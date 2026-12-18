@@ -133,11 +133,11 @@ Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](
 
 | Kompetenzstufe | Wortlaut LP21 (gekürzt) | Bezug zum Workflow |
 |---|---|---|
-| **MA.2.A.2.f** (Z1) | Rechteck, Quadrat, Dreieck, Kreis, Kugel und Würfel zerlegen und zusammensetzen (z. B. **falten, schneiden und aufkleben**) | Wörtlich der Papercraft-Prozess |
-| **MA.2.A.1.g** (Z2) | Geometrische Körper erkennen und benennen (Würfel, Quader, Kugel, Zylinder, Pyramide) | LKW = Quader + Zylinder |
+| **MA.2.A.2.c** (Z1) | Rechteck, Quadrat, Dreieck, Kreis, Kugel und Würfel zerlegen und zusammensetzen (z. B. **falten, schneiden und aufkleben**) | Wörtlich der Papercraft-Prozess |
+| **MA.2.A.1.f** (Z2) | Geometrische Körper erkennen und benennen (Würfel, Quader, Kugel, Zylinder, Pyramide) | LKW = Quader + Zylinder |
 | **MA.2.B.2.b** (Z2) | **Würfel- und Quadernetze durch Falten überprüfen** | Netz falten und prüfen, ob es schliesst |
-| **MA.2.C.1.i** (Z2) | Aus Quadraten und Rechtecken Würfel und Quader herstellen und umgekehrt **das Netz durch Abwickeln zeichnen** | Exakt der Unfolding-Schritt |
-| **MA.2.C.2.f** (Z2) | Nach bildlicher Anleitung falten | Bastelbogen mit Icon-Legende |
+| **MA.2.C.1.g** (Z2) | Aus Quadraten und Rechtecken Würfel und Quader herstellen und umgekehrt **das Netz durch Abwickeln zeichnen** | Exakt der Unfolding-Schritt |
+| **MA.2.C.2.d** (Z1–2) | Nach bildlicher Anleitung falten | Bastelbogen mit Icon-Legende |
 
 ### Medien und Informatik (MI)
 
