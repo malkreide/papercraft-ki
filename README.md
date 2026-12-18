@@ -115,7 +115,7 @@ Der Schwierigkeitsgrad muss die **«Zone der nächsten Entwicklung»** (Wygotski
 
 ## Bezug zum Lehrplan 21
 
-Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](https://v-fe.lehrplan.ch). Die Codes wurden gegen die offiziellen Kompetenz-Poster (TTG und MA, Zyklus 1 und 2) abgeglichen; Wortlaut gekürzt.
+Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](https://v-fe.lehrplan.ch). Die Codes wurden gegen die offiziellen Kompetenz-Poster (TTG, MA und MI, Zyklus 1 und 2) abgeglichen; Wortlaut gekürzt. Die Stufenbuchstaben auf den Postern weichen teils von der Online-Fassung ab; Details im Verifizierungsstand von [docs/LEHRPLAN21.md](docs/LEHRPLAN21.md).
 
 ### Textiles und Technisches Gestalten (TTG)
 
@@ -141,11 +141,13 @@ Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](
 
 ### Medien und Informatik (MI)
 
-| Kompetenz | Titel LP21 | Bezug zum Workflow |
+| Kompetenzstufe | Wortlaut LP21 (gekürzt) | Bezug zum Workflow |
 |---|---|---|
-| **MI.1.3** | Medien und Medienbeiträge produzieren | Eingabebild, Bastelbogen, Prozessdokumentation |
-| **MI.2.2** | Algorithmen | Bastelbogen als formale Anleitung; ComfyUI-Workflow als visueller Algorithmus |
-| **MI.2.3** | Informatiksysteme | KI als Werkzeug verstehen – nicht als Magie |
+| **MI.2.2.a** (Z1) | Formale Anleitungen erkennen und ihnen folgen (z. B. … Spiel- und **Bastelanleitungen** …) | Bastelbogen mit Icon-Legende |
+| **MI.1.3.c** (Z2) | Medien zum Erstellen und Präsentieren ihrer Arbeiten einsetzen | Bastelbogen gestalten, Prozess dokumentieren |
+| **MI.2.2.e** (Z2) | Verstehen, dass ein Computer nur vordefinierte Anweisungen ausführen kann … | Skript oder ComfyUI-Workflow als feste Abfolge von Schritten |
+| **MI.2.3.j** (Z2) | Lokale Geräte, lokales Netzwerk und das Internet als Speicherorte … unterscheiden | Lokale KI oder Online-Dienst: Wohin geht das Eingabebild? |
+| **MI.2.3.k** (Z2) | Relevanz von Leistungseinheiten für konkrete Anwendungen einschätzen (z. B. Speicherkapazität, Bildauflösung …) | Warum lokale KI eine starke Grafikkarte braucht |
 
 ### Überfachliche Kompetenzen
 

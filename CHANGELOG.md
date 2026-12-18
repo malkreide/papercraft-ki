@@ -11,7 +11,15 @@ die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 - Projekt A (Würfel): Durchlauf mit einem 5-jährigen Kind
 - Weitere Inkscape-Vorlagen (Legende Zyklus 2, Symbole) in `templates/inkscape/`
 - Beurteilungsraster für Lehrpersonen (Zyklus 1 und 2)
-- MI-Kompetenzstufen gegen das offizielle Poster prüfen
+- MA-Stufenbuchstaben in `docs/LEHRPLAN21.md` mit der Online-Fassung des Lehrplan 21 abgleichen (Poster und Online-Fassung vergeben teils andere Buchstaben)
+
+### Changed
+- `docs/LEHRPLAN21.md`: MI-Kompetenzstufen gegen die Kompetenz-Poster Medien und Informatik (Zyklus 1 und 2) geprüft und auf Stufenebene zugeordnet: MI.1.3.b/c/d/e, MI.2.2.a/e, MI.2.3.j/k, je mit Wortlaut, Zyklus und Poster-Zeile; Titel nach Poster korrigiert («Algorithmen», «Informatiksysteme»)
+- `docs/LEHRPLAN21.md`: MI-Codes folgen der Online-Fassung (Vorlage und Zürcher Fassung identisch), weil das Poster zusätzliche, teils gleichlautende Zeilen führt und die Buchstaben dort verschoben sind; Abweichung im Verifizierungsstand dokumentiert
+- `docs/LEHRPLAN21.md`: Zuordnung «Eingabe → Verarbeitung → Ausgabe» bei MI.2.2 gestrichen (erst Zyklus 3, MI.2.3.l); Zuordnung «Funktionsweise des KI-Modells» bei MI.2.3 gestrichen (keine Stufe in Zyklus 1–2), ersetzt durch MI.2.3.j (Speicherorte lokal oder Internet) und MI.2.3.k (Leistungseinheiten); Fragen bleiben als Gesprächsanlass ohne Code
+- `docs/LEHRPLAN21.md`: Verifizierungsstand MA auf ⚠️, weil eine Stichprobe abweichende Stufenbuchstaben in der Online-Fassung zeigt (z. B. Poster MA.2.C.1.i = online MA.2.C.1.g); TTG-Stichprobe ohne Abweichung
+- `docs/LEHRPLAN21.md`: Zyklus 1 um MI.2.2.a (formale Bastelanleitung befolgen) ergänzt; Zyklus 2 nennt MI.2.3.j und MI.2.3.k statt MI.2.3
+- `README.md`, `README.en.md`, `docs/WORKFLOW.md`: MI-Angaben und Hinweis auf abweichende Stufenbuchstaben nachgeführt
 
 ## [0.2.0] - 2026-12-18
 

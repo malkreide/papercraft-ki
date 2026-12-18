@@ -6,17 +6,21 @@
 
 ## Verifizierungsstand
 
-Die Codes und Formulierungen in diesem Dokument wurden am 8. Oktober 2026 gegen die offiziellen Kompetenz-Poster des Lehrplan 21 abgeglichen (TTG Zyklus 1 und 2, Mathematik Zyklus 1 und 2). Der Wortlaut der Kompetenzstufen ist dort entnommen und wo nötig gekürzt (gekennzeichnet mit «…»).
+Die Codes und Formulierungen in diesem Dokument wurden am 8. Oktober 2026 gegen die offiziellen Kompetenz-Poster des Lehrplan 21 abgeglichen (TTG Zyklus 1 und 2, Mathematik Zyklus 1 und 2), Medien und Informatik am 18. Dezember 2026 (Zyklus 1 und 2). Der Wortlaut der Kompetenzstufen ist dort entnommen und wo nötig gekürzt (gekennzeichnet mit «…»).
 
 | Fachbereich | Verifizierung |
 |---|---|
-| Textiles und Technisches Gestalten (TTG) | ✅ Codes und Stufen gegen Poster Zyklus 1/2 geprüft |
-| Mathematik (MA) | ✅ Codes und Stufen gegen Poster Zyklus 1/2 geprüft |
-| Medien und Informatik (MI) | ⚠️ Nur Kompetenz-Ebene (MI.1.3, MI.2.2, MI.2.3); Stufenkennungen nicht geprüft |
+| Textiles und Technisches Gestalten (TTG) | ✅ Codes und Stufen gegen Poster Zyklus 1/2 geprüft. Stichprobe TTG.2.D.1 am 18.12.2026: Buchstaben in der Online-Fassung identisch |
+| Mathematik (MA) | ⚠️ Wortlaut gegen Poster Zyklus 1/2 geprüft. Stichprobe am 18.12.2026: Die Stufenbuchstaben folgen dem Poster und weichen in der Online-Fassung teils ab (z. B. «… das Netz von Würfeln und Quadern durch Abwickeln zeichnen»: Poster MA.2.C.1.i, online MA.2.C.1.g). Abgleich mit der Online-Fassung offen |
+| Medien und Informatik (MI) | ✅ Wortlaut, Titel und Zyklus gegen Poster Zyklus 1/2 geprüft (18.12.2026). Codes nach der Online-Fassung, Poster-Zeile je Stufe angegeben (siehe unten) |
+
+**Stufenbuchstaben bei MI – Poster und Online-Fassung weichen ab.** Das MI-Poster (abgerufen am 18.12.2026, wird auf lehrplan.ch bei jedem Abruf neu erzeugt) führt mehr Zeilen, als die Online-Fassung Kompetenzstufen hat. Mehrere Zeilen tragen denselben oder fast denselben Wortlaut, z. B. MI.2.2 in Zyklus 1: Zeilen a und b identisch. Dadurch verschieben sich die Buchstaben: «verstehen, dass ein Computer nur vordefinierte Anweisungen ausführen kann …» steht auf dem Poster in Zeile f, online als MI.2.2.e. Die Online-Fassung der Vorlage ([v-ef.lehrplan.ch](https://v-ef.lehrplan.ch/index.php?code=b%7C10%7C0), Stand 29.2.2016) und die Zürcher Fassung ([zh.lehrplan.ch](https://zh.lehrplan.ch/index.php?code=b%7C10%7C0)) vergeben für alle hier verwendeten MI-Stufen dieselben Buchstaben. Dieses Dokument verwendet für MI darum die Online-Codes, die Lehrpersonen nachschlagen können, und nennt in der Spalte «Poster» die Zeile, aus der der Wortlaut stammt.
+
+Nicht geprüft: warum das Poster zusätzliche Zeilen führt (das Poster hat keine Legende); andere kantonale Fassungen als Zürich; die Bedeutung der Poster-Markierungen (graue Hinterlegung, rote gepunktete Linie, Pfeilsymbol).
 
 Kantonale Fassungen des Lehrplans (z. B. Zürich) können in Stufenkennungen und Beispielen leicht abweichen. Lehrpersonen prüfen die Zuordnung vor der Verwendung in Planungen oder Beurteilungen gegen die für sie gültige Fassung.
 
-**Lesehilfe Codes:** `TTG.2.D.1.1a` = Fachbereich TTG · Kompetenzbereich 2 (Prozesse und Produkte) · Handlungsaspekt D (Verfahren) · Kompetenz 1 · Stufe 1a. Die Zahl vor dem Buchstaben bezeichnet den Teilaspekt (z. B. 1 = Trennen, 2 = Umformen, 3 = Verbinden), der Buchstabe die Stufe.
+**Lesehilfe Codes:** `TTG.2.D.1.1a` = Fachbereich TTG · Kompetenzbereich 2 (Prozesse und Produkte) · Handlungsaspekt D (Verfahren) · Kompetenz 1 · Stufe 1a. Die Zahl vor dem Buchstaben bezeichnet den Teilaspekt (z. B. 1 = Trennen, 2 = Umformen, 3 = Verbinden), der Buchstabe die Stufe. `MI.2.2.a` = Modul Medien und Informatik · Kompetenzbereich 2 (Informatik) · Kompetenz 2 (Algorithmen) · Stufe a.
 
 ---
 
@@ -28,7 +32,7 @@ Der Papercraft-Workflow bildet einen vollständigen **Gestaltungs- bzw. Designpr
 |---|---|---|
 | **TTG** | Schneiden, Falten, Kleben; Werkzeuge der Feinmotorik entsprechend einsetzen; Schnittmuster als Planungsmittel | Schritte 4–5 (Layout, Bauen) |
 | **Mathematik** | Netz eines Körpers durch Abwickeln zeichnen; Würfel- und Quadernetze durch Falten überprüfen | Schritte 2–3 (Vereinfachen, Entfalten) |
-| **Medien und Informatik** | Medienbeiträge produzieren; Abläufe als Anleitung erkennen und befolgen; Informatiksysteme verstehen | Schritte 1–4 (Generieren bis Layout) |
+| **Medien und Informatik** | Formale Anleitungen erkennen und ihnen folgen; Medien zum Erstellen und Präsentieren einsetzen; Speicherorte und Leistungseinheiten von Informatiksystemen einschätzen | Schritte 1 (Generieren), 4 (Gestalten) und 5 (Bauen); Dokumentation |
 
 ---
 
@@ -147,15 +151,44 @@ Struktur: **MA.2.A** Operieren und Benennen · **MA.2.B** Erforschen und Argumen
 
 ## 3. Medien und Informatik (MI)
 
-Die Zuordnung erfolgt auf Kompetenz-Ebene. Die Stufenkennungen (a, b, c …) sind hier bewusst nicht aufgeführt, weil sie nicht gegen das offizielle Poster geprüft wurden.
+Struktur des Moduls: **MI.1** Medien · **MI.2** Informatik. Verwendet werden **MI.1.3** Medien und Medienbeiträge produzieren · **MI.2.2** Algorithmen · **MI.2.3** Informatiksysteme (Titel wie auf dem Poster).
 
-| Kompetenz | Titel (LP21) | Bezug zum Workflow |
-|---|---|---|
-| **MI.1.3** | Medien und Medienbeiträge produzieren | Eingabebild erstellen, Bastelbogen gestalten, Prozess dokumentieren (Fotos, Lernjournal) |
-| **MI.2.2** | Algorithmen: Abläufe beschreiben und in Programmen umsetzen | Der Bastelbogen ist eine formale Anleitung mit Symbolen; der ComfyUI-Workflow ist ein visueller Algorithmus (Eingabe → Verarbeitung → Ausgabe) |
-| **MI.2.3** | Informatiksysteme: Aufbau und Funktionsweise verstehen | KI als Werkzeug einordnen: Was macht das Modell mit dem Bild? Warum ist das Ergebnis «wobbelig»? Warum braucht es Nachbearbeitung? |
+Codes nach der Online-Fassung (Vorlage und Zürcher Fassung identisch). Die Spalte «Poster» nennt die Zeile auf dem Kompetenz-Poster des jeweiligen Zyklus, aus der der Wortlaut stammt; die Buchstaben weichen dort ab (siehe Verifizierungsstand).
 
-> **KI-Literacy:** Der Workflow bietet einen natürlichen Gesprächsanlass. Kinder erleben, dass KI nicht zaubert, sondern ein Werkzeug mit Stärken und Schwächen ist – und dass der Mensch die Reduktion, die Nähte und das Layout verantwortet.
+### MI.1.3 – Medien und Medienbeiträge produzieren
+
+Kompetenz: «Die Schülerinnen und Schüler können Gedanken, Meinungen, Erfahrungen und Wissen in Medienbeiträge umsetzen und unter Einbezug der Gesetze, Regeln und Wertesysteme auch veröffentlichen.»
+
+| Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow | Poster |
+|---|---|---|---|---|
+| MI.1.3.b | 1 | können einfache Bild-, Text-, Tondokumente gestalten und präsentieren | Fertiges Modell fotografieren und zeigen; Lernjournal mit Foto und wenigen Worten | Zyklus 1, Zeile d (Variante ohne «Ton»: e) |
+| MI.1.3.c | 2 | können Medien zum Erstellen und Präsentieren ihrer Arbeiten einsetzen (z.B. Klassenzeitung, Klassenblog, Hörspiel, Videoclip) | Modell in Blockbench erstellen, Bastelbogen gemeinsam am Computer gestalten; Prozess Bild → 3D → Netz → Modell dokumentieren und vorstellen | Zyklus 2, Zeile f (Variante ohne «Videoclip»: g) |
+| MI.1.3.d | 2 | können in ihren Medienbeiträgen die Sicherheitsregeln im Umgang mit persönlichen Daten einbeziehen (z.B. Angaben zur Person, Passwort, Nickname) | Prozessfotos ohne Namen und ohne erkennbare Gesichter veröffentlichen | Zyklus 2, Zeile h |
+| MI.1.3.e | 2 | können Medieninhalte weiterverwenden und unter Angabe der Quelle in Eigenproduktionen integrieren (z.B. Vortrag, Blog/Klassenblog) | Fremde Referenz- oder Eingabebilder mit Quellenangabe verwenden; KI-generierte Teile auf dem Bastelbogen kennzeichnen | Zyklus 2, Zeile i |
+
+### MI.2.2 – Algorithmen
+
+Kompetenz: «Die Schülerinnen und Schüler können einfache Problemstellungen analysieren, mögliche Lösungsverfahren beschreiben und in Programmen umsetzen.»
+
+| Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow | Poster |
+|---|---|---|---|---|
+| MI.2.2.a | 1 | können formale Anleitungen erkennen und ihnen folgen (z.B. Koch- und Backrezepte, Spiel- und **Bastelanleitungen**, Tanzchoreographien) | Der Bastelbogen mit Icon-Legende und nummerierten Teilen ist eine formale Bastelanleitung: schneiden, falten, kleben in vorgegebener Reihenfolge | Zyklus 1, Zeilen a und b (gleicher Wortlaut) |
+| MI.2.2.e | 2 | verstehen, dass ein Computer nur vordefinierte Anweisungen ausführen kann und dass ein Programm eine Abfolge von solchen Anweisungen ist | Ein Skript aus `scripts/` oder die Nodes eines ComfyUI-Workflows zeigen: Der Computer arbeitet eine festgelegte Folge von Schritten ab (Netz entfalten → Laschen anfügen → Legende setzen) | Zyklus 2, Zeile f |
+
+### MI.2.3 – Informatiksysteme
+
+Kompetenz: «Die Schülerinnen und Schüler verstehen Aufbau und Funktionsweise von informationsverarbeitenden Systemen und können Konzepte der sicheren Datenverarbeitung anwenden.»
+
+| Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow | Poster |
+|---|---|---|---|---|
+| MI.2.3.j | 2 | können lokale Geräte, lokales Netzwerk und das Internet als Speicherorte für private und öffentliche Daten unterscheiden | Lokale KI oder gehosteter Dienst: Bleibt das Eingabebild auf dem eigenen Rechner, oder geht es ins Internet? | Zyklus 2, Zeile l (Poster markiert Übergang zu Zyklus 3) |
+| MI.2.3.k | 2 | haben eine Vorstellung von den Leistungseinheiten informationsverarbeitender Systeme und können deren Relevanz für konkrete Anwendungen einschätzen (z.B. Speicherkapazität, Bildauflösung, Rechenkapazität, …) | Warum braucht TRELLIS.2 mehr Grafikspeicher als TripoSR? Warum genügt ein Eingabebild mit 512×512 px? Warum klappt lokale Generierung auf Schulgeräten meist nicht? | Zyklus 2, Zeile m (Poster markiert Übergang zu Zyklus 3) |
+
+> **Hinweis zur Abgrenzung:** Das Prinzip Eingabe – Verarbeitung – Ausgabe ist erst in Zyklus 3 als Kompetenzstufe formuliert (MI.2.3.l online, Poster Zyklus 3 Zeile o). Wie ein KI-Modell aus einem Bild ein 3D-Modell macht, behandelt keine Kompetenzstufe in Zyklus 1 oder 2. Beides wird darum hier keinem Code zugeordnet.
+
+> **KI-Literacy:** Der Workflow bietet einen natürlichen Gesprächsanlass. Kinder erleben, dass KI nicht zaubert, sondern ein Werkzeug mit Stärken und Schwächen ist – und dass der Mensch die Reduktion, die Nähte und das Layout verantwortet. Fragen wie «Was macht das Modell mit dem Bild?» oder «Warum ist das Ergebnis wobbelig?» eignen sich dafür, auch ohne eigene Kompetenzstufe.
+
+> **Querbezug Anwendungskompetenzen:** Das Poster nennt für «Produktion und Präsentation» (Zyklus 1–2: «können Medien zum gegenseitigen Austausch sowie zum Erstellen und Präsentieren ihrer Arbeiten einsetzen …») als Ort der Einarbeitung unter anderem MI.1.3 und TTG.1.B.2.a – dieselben Kompetenzen, denen hier das Dokumentieren und Präsentieren zugeordnet ist.
 
 ---
 
@@ -192,14 +225,14 @@ Die Zuordnung erfolgt auf Kompetenz-Ebene. Die Stufenkennungen (a, b, c …) sin
 ### Zyklus 1 (Kindergarten – 2. Klasse)
 
 - **Projekt:** A (Würfel), vorbereitet durch die Lehrperson in Blockbench
-- **Kernkompetenzen:** TTG.2.D.1.1a/2a/3a (schneiden, falten, kleben), TTG.2.E.1.2a (Schere feinmotorisch), MA.2.A.2.f (falten, schneiden, aufkleben)
+- **Kernkompetenzen:** TTG.2.D.1.1a/2a/3a (schneiden, falten, kleben), TTG.2.E.1.2a (Schere feinmotorisch), MA.2.A.2.f (falten, schneiden, aufkleben), MI.2.2.a (formale Bastelanleitung befolgen)
 - **KI-Anteil:** keiner im Unterricht; die Lehrperson bereitet die Bögen vor
 - **Sozialform:** geführte Aktivität, Halbklasse oder Eltern-Kind
 
 ### Zyklus 2 (3.–6. Klasse)
 
 - **Projekte:** B–D, zunehmend selbständige Nutzung der digitalen Werkzeuge
-- **Kernkompetenzen:** TTG.2.A.3.b (Schnittmuster als Planungsmittel), MA.2.B.2.b (Netze durch Falten überprüfen), MA.2.C.1.i (Netz durch Abwickeln zeichnen), MA.2.C.2.j (mit dem Computer Formen anordnen), MI.2.3 (Informatiksysteme)
+- **Kernkompetenzen:** TTG.2.A.3.b (Schnittmuster als Planungsmittel), MA.2.B.2.b (Netze durch Falten überprüfen), MA.2.C.1.i (Netz durch Abwickeln zeichnen), MA.2.C.2.j (mit dem Computer Formen anordnen), MI.2.3.j (lokale KI oder Internet) und MI.2.3.k (Rechenleistung, Bildauflösung)
 - **KI-Anteil:** Schülerinnen und Schüler beobachten die Generierung und reflektieren das Ergebnis
 - **Sozialform:** Partnerarbeit, zunehmend eigenständig
 
@@ -210,5 +243,7 @@ Die Zuordnung erfolgt auf Kompetenz-Ebene. Die Stufenkennungen (a, b, c …) sin
 - Lehrplan 21, D-EDK (Vorlage), [v-fe.lehrplan.ch](https://v-fe.lehrplan.ch)
 - Kompetenz-Poster TTG Zyklus 1 und 2, [v-ef.lehrplan.ch/container/STAMM_DE_Poster_GES_TTG_Zyklus_1.pdf](https://v-ef.lehrplan.ch/container/STAMM_DE_Poster_GES_TTG_Zyklus_1.pdf) und […Zyklus_2.pdf](https://v-ef.lehrplan.ch/container/STAMM_DE_Poster_GES_TTG_Zyklus_2.pdf)
 - Kompetenz-Poster Mathematik Zyklus 1 und 2, [v-ef.lehrplan.ch/container/STAMM_DE_Poster_MA_Zyklus_1.pdf](https://v-ef.lehrplan.ch/container/STAMM_DE_Poster_MA_Zyklus_1.pdf) und […Zyklus_2.pdf](https://v-ef.lehrplan.ch/container/STAMM_DE_Poster_MA_Zyklus_2.pdf)
+- Kompetenz-Poster Medien und Informatik Zyklus 1 und 2, [v-ef.lehrplan.ch/container/STAMM_DE_Poster_MI_Zyklus_1.pdf](https://v-ef.lehrplan.ch/container/STAMM_DE_Poster_MI_Zyklus_1.pdf) und […Zyklus_2.pdf](https://v-ef.lehrplan.ch/container/STAMM_DE_Poster_MI_Zyklus_2.pdf); für den Hinweis zu Zyklus 3 […Zyklus_3.pdf](https://v-ef.lehrplan.ch/container/STAMM_DE_Poster_MI_Zyklus_3.pdf)
+- Online-Fassung Medien und Informatik, Vorlage: [MI.1.3](https://v-ef.lehrplan.ch/index.php?code=a%7C10%7C0%7C1%7C0%7C3), [MI.2.2](https://v-ef.lehrplan.ch/index.php?code=a%7C10%7C0%7C2%7C0%7C2), [MI.2.3](https://v-ef.lehrplan.ch/index.php?code=a%7C10%7C0%7C2%7C0%7C3); Zürcher Fassung: [MI.1.3](https://zh.lehrplan.ch/index.php?code=a%7C10%7C0%7C1%7C0%7C3), [MI.2.2](https://zh.lehrplan.ch/index.php?code=a%7C10%7C0%7C2%7C0%7C2), [MI.2.3](https://zh.lehrplan.ch/index.php?code=a%7C10%7C0%7C2%7C0%7C3)
 - Didaktische Hinweise TTG, [v-fe.lehrplan.ch/index.php?code=e|7|4](https://v-fe.lehrplan.ch/index.php?code=e%7C7%7C4)
 - Stuber, T. et al. (2020): *Technik und Design. Zyklus 1.* Bern: hep verlag.
