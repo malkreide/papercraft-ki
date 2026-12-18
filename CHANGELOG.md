@@ -20,6 +20,7 @@ die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 - `docs/LEHRPLAN21.md`: Verifizierungsstand MA auf ⚠️, weil eine Stichprobe abweichende Stufenbuchstaben in der Online-Fassung zeigt (z. B. Poster MA.2.C.1.i = online MA.2.C.1.g); TTG-Stichprobe ohne Abweichung
 - `docs/LEHRPLAN21.md`: Zyklus 1 um MI.2.2.a (formale Bastelanleitung befolgen) ergänzt; Zyklus 2 nennt MI.2.3.j und MI.2.3.k statt MI.2.3
 - `README.md`, `README.en.md`, `docs/WORKFLOW.md`: MI-Angaben und Hinweis auf abweichende Stufenbuchstaben nachgeführt
+- `docs/LEHRPLAN21.md`, `README.md`: MI.2.3.j und MI.2.3.k korrigiert von Zyklus 2 auf 2–3 (online «Auftrag 3. Zyklus» mit Übergang aus Zyklus 2); in Zyklus 2 neu MI.2.2.e als Kernkompetenz, MI.2.3.j/k als Übergang zu Zyklus 3; «Lesehilfe Zyklus» ergänzt
 
 ## [0.2.0] - 2026-12-18
 

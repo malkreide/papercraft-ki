@@ -12,7 +12,7 @@ Die Codes und Formulierungen in diesem Dokument wurden am 8. Oktober 2026 gegen 
 |---|---|
 | Textiles und Technisches Gestalten (TTG) | ✅ Codes und Stufen gegen Poster Zyklus 1/2 geprüft. Stichprobe TTG.2.D.1 am 18.12.2026: Buchstaben in der Online-Fassung identisch |
 | Mathematik (MA) | ⚠️ Wortlaut gegen Poster Zyklus 1/2 geprüft. Stichprobe am 18.12.2026: Die Stufenbuchstaben folgen dem Poster und weichen in der Online-Fassung teils ab (z. B. «… das Netz von Würfeln und Quadern durch Abwickeln zeichnen»: Poster MA.2.C.1.i, online MA.2.C.1.g). Abgleich mit der Online-Fassung offen |
-| Medien und Informatik (MI) | ✅ Wortlaut, Titel und Zyklus gegen Poster Zyklus 1/2 geprüft (18.12.2026). Codes nach der Online-Fassung, Poster-Zeile je Stufe angegeben (siehe unten) |
+| Medien und Informatik (MI) | ✅ Wortlaut und Titel gegen Poster Zyklus 1/2 geprüft (18.12.2026). Codes und Zyklen nach der Online-Fassung, Poster-Zeile je Stufe angegeben (siehe unten) |
 
 **Stufenbuchstaben bei MI – Poster und Online-Fassung weichen ab.** Das MI-Poster (abgerufen am 18.12.2026, wird auf lehrplan.ch bei jedem Abruf neu erzeugt) führt mehr Zeilen, als die Online-Fassung Kompetenzstufen hat. Mehrere Zeilen tragen denselben oder fast denselben Wortlaut, z. B. MI.2.2 in Zyklus 1: Zeilen a und b identisch. Dadurch verschieben sich die Buchstaben: «verstehen, dass ein Computer nur vordefinierte Anweisungen ausführen kann …» steht auf dem Poster in Zeile f, online als MI.2.2.e. Die Online-Fassung der Vorlage ([v-ef.lehrplan.ch](https://v-ef.lehrplan.ch/index.php?code=b%7C10%7C0), Stand 29.2.2016) und die Zürcher Fassung ([zh.lehrplan.ch](https://zh.lehrplan.ch/index.php?code=b%7C10%7C0)) vergeben für alle hier verwendeten MI-Stufen dieselben Buchstaben. Dieses Dokument verwendet für MI darum die Online-Codes, die Lehrpersonen nachschlagen können, und nennt in der Spalte «Poster» die Zeile, aus der der Wortlaut stammt.
 
@@ -21,6 +21,8 @@ Nicht geprüft: warum das Poster zusätzliche Zeilen führt (das Poster hat kein
 Kantonale Fassungen des Lehrplans (z. B. Zürich) können in Stufenkennungen und Beispielen leicht abweichen. Lehrpersonen prüfen die Zuordnung vor der Verwendung in Planungen oder Beurteilungen gegen die für sie gültige Fassung.
 
 **Lesehilfe Codes:** `TTG.2.D.1.1a` = Fachbereich TTG · Kompetenzbereich 2 (Prozesse und Produkte) · Handlungsaspekt D (Verfahren) · Kompetenz 1 · Stufe 1a. Die Zahl vor dem Buchstaben bezeichnet den Teilaspekt (z. B. 1 = Trennen, 2 = Umformen, 3 = Verbinden), der Buchstabe die Stufe. `MI.2.2.a` = Modul Medien und Informatik · Kompetenzbereich 2 (Informatik) · Kompetenz 2 (Algorithmen) · Stufe a.
+
+**Lesehilfe Zyklus:** «1–2» bzw. «2–3» bezeichnet eine Übergangsstufe. Die Online-Fassung weist sie als Auftrag des höheren Zyklus aus und markiert den Übergang aus dem tieferen.
 
 ---
 
@@ -181,8 +183,8 @@ Kompetenz: «Die Schülerinnen und Schüler verstehen Aufbau und Funktionsweise 
 
 | Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow | Poster |
 |---|---|---|---|---|
-| MI.2.3.j | 2 | können lokale Geräte, lokales Netzwerk und das Internet als Speicherorte für private und öffentliche Daten unterscheiden | Lokale KI oder gehosteter Dienst: Bleibt das Eingabebild auf dem eigenen Rechner, oder geht es ins Internet? | Zyklus 2, Zeile l (Poster markiert Übergang zu Zyklus 3) |
-| MI.2.3.k | 2 | haben eine Vorstellung von den Leistungseinheiten informationsverarbeitender Systeme und können deren Relevanz für konkrete Anwendungen einschätzen (z.B. Speicherkapazität, Bildauflösung, Rechenkapazität, …) | Warum braucht TRELLIS.2 mehr Grafikspeicher als TripoSR? Warum genügt ein Eingabebild mit 512×512 px? Warum klappt lokale Generierung auf Schulgeräten meist nicht? | Zyklus 2, Zeile m (Poster markiert Übergang zu Zyklus 3) |
+| MI.2.3.j | 2–3 | können lokale Geräte, lokales Netzwerk und das Internet als Speicherorte für private und öffentliche Daten unterscheiden | Lokale KI oder gehosteter Dienst: Bleibt das Eingabebild auf dem eigenen Rechner, oder geht es ins Internet? | Zyklus 2, Zeile l |
+| MI.2.3.k | 2–3 | haben eine Vorstellung von den Leistungseinheiten informationsverarbeitender Systeme und können deren Relevanz für konkrete Anwendungen einschätzen (z.B. Speicherkapazität, Bildauflösung, Rechenkapazität, …) | Warum braucht TRELLIS.2 mehr Grafikspeicher als TripoSR? Warum genügt ein Eingabebild mit 512×512 px? Warum klappt lokale Generierung auf Schulgeräten meist nicht? | Zyklus 2, Zeile m |
 
 > **Hinweis zur Abgrenzung:** Das Prinzip Eingabe – Verarbeitung – Ausgabe ist erst in Zyklus 3 als Kompetenzstufe formuliert (MI.2.3.l online, Poster Zyklus 3 Zeile o). Wie ein KI-Modell aus einem Bild ein 3D-Modell macht, behandelt keine Kompetenzstufe in Zyklus 1 oder 2. Beides wird darum hier keinem Code zugeordnet.
 
@@ -232,7 +234,7 @@ Kompetenz: «Die Schülerinnen und Schüler verstehen Aufbau und Funktionsweise 
 ### Zyklus 2 (3.–6. Klasse)
 
 - **Projekte:** B–D, zunehmend selbständige Nutzung der digitalen Werkzeuge
-- **Kernkompetenzen:** TTG.2.A.3.b (Schnittmuster als Planungsmittel), MA.2.B.2.b (Netze durch Falten überprüfen), MA.2.C.1.i (Netz durch Abwickeln zeichnen), MA.2.C.2.j (mit dem Computer Formen anordnen), MI.2.3.j (lokale KI oder Internet) und MI.2.3.k (Rechenleistung, Bildauflösung)
+- **Kernkompetenzen:** TTG.2.A.3.b (Schnittmuster als Planungsmittel), MA.2.B.2.b (Netze durch Falten überprüfen), MA.2.C.1.i (Netz durch Abwickeln zeichnen), MA.2.C.2.j (mit dem Computer Formen anordnen), MI.2.2.e (Computer führt vordefinierte Anweisungen aus); im Übergang zu Zyklus 3: MI.2.3.j (lokale KI oder Internet) und MI.2.3.k (Rechenleistung, Bildauflösung)
 - **KI-Anteil:** Schülerinnen und Schüler beobachten die Generierung und reflektieren das Ergebnis
 - **Sozialform:** Partnerarbeit, zunehmend eigenständig
 

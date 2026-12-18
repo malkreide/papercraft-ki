@@ -146,8 +146,8 @@ Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](
 | **MI.2.2.a** (Z1) | Formale Anleitungen erkennen und ihnen folgen (z. B. … Spiel- und **Bastelanleitungen** …) | Bastelbogen mit Icon-Legende |
 | **MI.1.3.c** (Z2) | Medien zum Erstellen und Präsentieren ihrer Arbeiten einsetzen | Bastelbogen gestalten, Prozess dokumentieren |
 | **MI.2.2.e** (Z2) | Verstehen, dass ein Computer nur vordefinierte Anweisungen ausführen kann … | Skript oder ComfyUI-Workflow als feste Abfolge von Schritten |
-| **MI.2.3.j** (Z2) | Lokale Geräte, lokales Netzwerk und das Internet als Speicherorte … unterscheiden | Lokale KI oder Online-Dienst: Wohin geht das Eingabebild? |
-| **MI.2.3.k** (Z2) | Relevanz von Leistungseinheiten für konkrete Anwendungen einschätzen (z. B. Speicherkapazität, Bildauflösung …) | Warum lokale KI eine starke Grafikkarte braucht |
+| **MI.2.3.j** (Z2–3) | Lokale Geräte, lokales Netzwerk und das Internet als Speicherorte … unterscheiden | Lokale KI oder Online-Dienst: Wohin geht das Eingabebild? |
+| **MI.2.3.k** (Z2–3) | Relevanz von Leistungseinheiten für konkrete Anwendungen einschätzen (z. B. Speicherkapazität, Bildauflösung …) | Warum lokale KI eine starke Grafikkarte braucht |
 
 ### Überfachliche Kompetenzen
 
