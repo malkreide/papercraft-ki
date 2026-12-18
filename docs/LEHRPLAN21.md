@@ -6,21 +6,23 @@
 
 ## Verifizierungsstand
 
-Die Codes und Formulierungen in diesem Dokument wurden am 8. Oktober 2026 gegen die offiziellen Kompetenz-Poster des Lehrplan 21 abgeglichen (TTG Zyklus 1 und 2, Mathematik Zyklus 1 und 2), Medien und Informatik am 18. Dezember 2026 (Zyklus 1 und 2). Der Wortlaut der Kompetenzstufen ist dort entnommen und wo nötig gekürzt (gekennzeichnet mit «…»).
+Der Wortlaut der Kompetenzstufen stammt aus den offiziellen Kompetenz-Postern des Lehrplan 21 (TTG und Mathematik geprüft am 8. Oktober 2026, Medien und Informatik am 18. Dezember 2026, je Zyklus 1 und 2) und ist wo nötig gekürzt (gekennzeichnet mit «…»). Codes und Zyklen folgen der Online-Fassung: Am 18. Dezember 2026 wurde jede Tabellenzeile gegen die Vorlage ([v-ef.lehrplan.ch](https://v-ef.lehrplan.ch), Stand 29.2.2016) und die Zürcher Fassung ([zh.lehrplan.ch](https://zh.lehrplan.ch)) abgeglichen. Beide vergeben für alle hier verwendeten Stufen dieselben Codes und Zyklen.
 
 | Fachbereich | Verifizierung |
 |---|---|
-| Textiles und Technisches Gestalten (TTG) | ✅ Codes und Stufen gegen Poster Zyklus 1/2 geprüft. Stichprobe TTG.2.D.1 am 18.12.2026: Buchstaben in der Online-Fassung identisch |
-| Mathematik (MA) | ⚠️ Wortlaut gegen Poster Zyklus 1/2 geprüft. Stichprobe am 18.12.2026: Die Stufenbuchstaben folgen dem Poster und weichen in der Online-Fassung teils ab (z. B. «… das Netz von Würfeln und Quadern durch Abwickeln zeichnen»: Poster MA.2.C.1.i, online MA.2.C.1.g). Abgleich mit der Online-Fassung offen |
-| Medien und Informatik (MI) | ✅ Wortlaut, Titel und Zyklus gegen Poster Zyklus 1/2 geprüft (18.12.2026). Codes nach der Online-Fassung, Poster-Zeile je Stufe angegeben (siehe unten) |
+| Textiles und Technisches Gestalten (TTG) | ✅ Wortlaut gegen Poster Zyklus 1/2 geprüft. Codes und Zyklen am 18.12.2026 gegen die Online-Fassung abgeglichen: 27 von 31 Zeilen stimmten, 4 umgestellt (TTG.2.A.2.c → .b, TTG.2.B.1.2e → .2d, TTG.2.C.1.2c → .2b; TTG.2.B.1.1b ist online eine Übergangsstufe 1–2) |
+| Mathematik (MA) | ✅ Wortlaut gegen Poster Zyklus 1/2 geprüft. Codes und Zyklen am 18.12.2026 gegen die Online-Fassung abgeglichen und umgestellt: 13 von 14 Codes trugen den abweichenden Poster-Buchstaben (z. B. «… das Netz von Würfeln und Quadern durch Abwickeln zeichnen»: Poster MA.2.C.1.i, online MA.2.C.1.g), 5 Stufen sind online Übergangsstufen (1–2 bzw. 2–3) |
+| Medien und Informatik (MI) | ✅ Wortlaut und Titel gegen Poster Zyklus 1/2 geprüft (18.12.2026). Codes und Zyklen nach der Online-Fassung, Poster-Zeile je Stufe angegeben (siehe unten) |
 
-**Stufenbuchstaben bei MI – Poster und Online-Fassung weichen ab.** Das MI-Poster (abgerufen am 18.12.2026, wird auf lehrplan.ch bei jedem Abruf neu erzeugt) führt mehr Zeilen, als die Online-Fassung Kompetenzstufen hat. Mehrere Zeilen tragen denselben oder fast denselben Wortlaut, z. B. MI.2.2 in Zyklus 1: Zeilen a und b identisch. Dadurch verschieben sich die Buchstaben: «verstehen, dass ein Computer nur vordefinierte Anweisungen ausführen kann …» steht auf dem Poster in Zeile f, online als MI.2.2.e. Die Online-Fassung der Vorlage ([v-ef.lehrplan.ch](https://v-ef.lehrplan.ch/index.php?code=b%7C10%7C0), Stand 29.2.2016) und die Zürcher Fassung ([zh.lehrplan.ch](https://zh.lehrplan.ch/index.php?code=b%7C10%7C0)) vergeben für alle hier verwendeten MI-Stufen dieselben Buchstaben. Dieses Dokument verwendet für MI darum die Online-Codes, die Lehrpersonen nachschlagen können, und nennt in der Spalte «Poster» die Zeile, aus der der Wortlaut stammt.
+**Warum Poster und Online-Fassung abweichen:** Die Poster (auf lehrplan.ch bei jedem Abruf neu erzeugt, abgerufen am 18.12.2026) führen mehr Zeilen, als die Online-Fassung Kompetenzstufen hat, und buchstabieren diese Zeilen durch. Beim MI-Poster tragen mehrere Zeilen denselben Wortlaut, z. B. MI.2.2 in Zyklus 1: Zeilen a und b. Dadurch verschieben sich die Buchstaben: «… das Netz von Würfeln und Quadern durch Abwickeln zeichnen» steht auf dem Poster als MA.2.C.1.i, online als MA.2.C.1.g. Massgebend sind in diesem Dokument die Online-Codes, weil Lehrpersonen sie in der Vorlage und in der kantonalen Fassung nachschlagen können. Bei MI nennt die Spalte «Poster» zusätzlich die Zeile, aus der der Wortlaut stammt.
 
 Nicht geprüft: warum das Poster zusätzliche Zeilen führt (das Poster hat keine Legende); andere kantonale Fassungen als Zürich; die Bedeutung der Poster-Markierungen (graue Hinterlegung, rote gepunktete Linie, Pfeilsymbol).
 
-Kantonale Fassungen des Lehrplans (z. B. Zürich) können in Stufenkennungen und Beispielen leicht abweichen. Lehrpersonen prüfen die Zuordnung vor der Verwendung in Planungen oder Beurteilungen gegen die für sie gültige Fassung.
+Andere kantonale Fassungen des Lehrplans können in Stufenkennungen und Beispielen leicht abweichen. Lehrpersonen prüfen die Zuordnung vor der Verwendung in Planungen oder Beurteilungen gegen die für sie gültige Fassung.
 
 **Lesehilfe Codes:** `TTG.2.D.1.1a` = Fachbereich TTG · Kompetenzbereich 2 (Prozesse und Produkte) · Handlungsaspekt D (Verfahren) · Kompetenz 1 · Stufe 1a. Die Zahl vor dem Buchstaben bezeichnet den Teilaspekt (z. B. 1 = Trennen, 2 = Umformen, 3 = Verbinden), der Buchstabe die Stufe. `MI.2.2.a` = Modul Medien und Informatik · Kompetenzbereich 2 (Informatik) · Kompetenz 2 (Algorithmen) · Stufe a.
+
+**Lesehilfe Zyklus:** «1–2» bzw. «2–3» bezeichnet eine Übergangsstufe. Die Online-Fassung weist sie als Auftrag des höheren Zyklus aus und markiert den Übergang aus dem tieferen.
 
 ---
 
@@ -49,7 +51,7 @@ Innerhalb von TTG.2: **A** Gestaltungs- bzw. Designprozess · **B** Funktion und
 | TTG.2.A.1.a | 1 | können ihre Aufmerksamkeit auf ein Thema richten, Ideen sammeln und ordnen | Motivwahl: «Was möchtest du basteln?» Referenzbilder sammeln |
 | TTG.2.A.1.b | 2 | können eine Aufgabenstellung erfassen, Ideen und Informationen sammeln und nach eigenen oder vorgegebenen Kriterien ordnen | Prompt formulieren, Eingabebild auswählen, Schwierigkeitsgrad festlegen |
 | TTG.2.A.2.a | 1 | können bewusst einen Aspekt der Gestaltung in ihr Vorhaben integrieren (z.B. zu Funktion, Konstruktion, Gestaltungselemente, Verfahren, Material) | Entscheidung über Farbe, Grösse, Form des Modells |
-| TTG.2.A.2.c | 2 | können zu ausgewählten Aspekten Lösungen suchen und eigene Produktideen entwickeln … können Lösungen für eigene Produktideen aus Experimentierreihen ableiten | Varianten des KI-Modells vergleichen, Decimate-Parameter ausprobieren |
+| TTG.2.A.2.b | 2 | können zu ausgewählten Aspekten Lösungen suchen und eigene Produktideen entwickeln … können Lösungen für eigene Produktideen aus Experimentierreihen ableiten | Varianten des KI-Modells vergleichen, Decimate-Parameter ausprobieren |
 | TTG.2.A.3.a | 1 | können in einem Prozess angeleitete Schritte mit eigenen Ideen verbinden; können individuelle Produkte unter vorgegebenen Bedingungen und mit Unterstützung herstellen | Bastelbogen nach Anleitung bauen, eigene Farben/Motive einbringen |
 | TTG.2.A.3.b | 2 | können die formalen, funktionalen und konstruktiven Bedingungen der Aufgabenstellung berücksichtigen und für die Planung des Prozesses verwenden (z.B. Skizze, Plan, Arbeitsablauf, **Schnittmuster**, Modell); können das geplante Produkt mit punktueller Unterstützung herstellen | Der Bastelbogen *ist* das Schnittmuster; Reihenfolge der Teile planen |
 
@@ -57,9 +59,9 @@ Innerhalb von TTG.2: **A** Gestaltungs- bzw. Designprozess · **B** Funktion und
 
 | Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow |
 |---|---|---|---|
-| TTG.2.B.1.1b | 1 | können für ihre eigenen Spielideen Objekte erfinden und herstellen (z.B. Geschicklichkeitsspiel, Windspiel, Spielplan) | Spielobjekte (Fahrzeuge, Figuren, Gebäude) aus Papier herstellen |
+| TTG.2.B.1.1b | 1–2 | … können für ihre eigenen Spielideen Objekte erfinden und herstellen (z.B. Geschicklichkeitsspiel, Windspiel, Spielplan) | Spielobjekte (Fahrzeuge, Figuren, Gebäude) aus Papier herstellen |
 | TTG.2.B.1.3a | 1 | können mit Materialien spielen und einfache Bauten konstruieren (z.B. Verpackungsmaterial, Steine, Dachlatten, Seile, Tücher) | Papiermodell als Konstruktion aus Flächen und Kanten |
-| TTG.2.B.1.2e | 2 | können den Schritt von zweidimensionalen Schnittmustern zu dreidimensionalen Kleidungsstücken oder Accessoires nachvollziehen und unter Anleitung ausführen | Direkte Analogie: 2D-Netz → 3D-Objekt (Transfer vom Textilen aufs Papier) |
+| TTG.2.B.1.2d | 2–3 | können den Schritt von zweidimensionalen Schnittmustern zu dreidimensionalen Kleidungsstücken oder Accessoires nachvollziehen und unter Anleitung ausführen | Direkte Analogie: 2D-Netz → 3D-Objekt (Transfer vom Textilen aufs Papier) |
 | TTG.2.B.1.3c | 2 | können Funktionen von stabilisierenden Elementen in Konstruktionen und Bauten erkennen und anwenden (z.B. Stütze, Verspannung, Verstrebung, Profil) | Klebelaschen und Kanten als stabilisierende Elemente; Papiergrammatur |
 
 ### TTG.2.C – Gestaltungselemente
@@ -68,7 +70,7 @@ Innerhalb von TTG.2: **A** Gestaltungs- bzw. Designprozess · **B** Funktion und
 |---|---|---|---|
 | TTG.2.C.1.2a | 1 | können Formen, Grössen, Ordnungen und Muster unterscheiden und erzählend beschreiben | Flächen des Modells benennen: Quadrat, Rechteck, Dreieck |
 | TTG.2.C.1.3a | 1 | können Farben unterscheiden und benennen und zu einfachen Aufträgen gezielt auswählen | Farbgebung des Modells in Blockbench oder Inkscape |
-| TTG.2.C.1.2c | 2 | können dreidimensionale Formen in ihren Produkten bewusst einsetzen (z.B. geometrische, organische, unregelmässige Formen) | Low-Poly-Vereinfachung: geometrische vs. organische Formen |
+| TTG.2.C.1.2b | 2 | … können dreidimensionale Formen in ihren Produkten bewusst einsetzen (z.B. geometrische, organische, unregelmässige Formen) | Low-Poly-Vereinfachung: geometrische vs. organische Formen |
 
 ### TTG.2.D – Verfahren
 
@@ -120,30 +122,30 @@ Struktur: **MA.2.A** Operieren und Benennen · **MA.2.B** Erforschen und Argumen
 
 | Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow |
 |---|---|---|---|
-| MA.2.A.1.b | 1 | können Kreis, Dreieck, Rechteck, Quadrat, Würfel und Kugel benennen | Projekt A: der Würfel |
-| MA.2.A.1.d | 1 | beschreiben Raumlagen mit den Begriffen zwischen, neben, auf, über, unter, innerhalb, ausserhalb, in der Mitte, vor, hinter, links, rechts | Zusammenbau: «Die Lasche kommt *hinter* die Fläche» |
-| MA.2.A.2.f | 1 | können Rechteck, Quadrat, Dreieck, Kreis, Kugel und Würfel zerlegen und zusammensetzen (z.B. **falten, schneiden und aufkleben**; Tangramteile) | Wörtliche Beschreibung des Papercraft-Prozesses |
-| MA.2.A.1.f | 2 | verstehen und verwenden die Begriffe Punkt, Ecke, Kante, Seitenfläche, Würfel, Quader | Fachsprache beim Entfalten in Blender (Edge, Face, Vertex) |
-| MA.2.A.1.g | 2 | erkennen und benennen geometrische Körper (Würfel, Quader, Kugel, Zylinder, Pyramide) und Figuren in der Umwelt und auf Bildern | LKW = Quader + Zylinder; Haus = Quader + Prisma |
-| MA.2.A.1.j | 2 | verstehen und verwenden die Begriffe Koordinaten, Ansicht, Seitenansicht, Aufsicht, Vorderansicht | Blender-Viewport: Front/Side/Top View |
-| MA.2.A.2.i | 2 | können reale Körper verschieben, kippen, drehen und erkennen entsprechende Abbildungen (z.B. einen Würfel zwei Mal kippen) | Mentale Rotation beim Zusammenbau |
+| MA.2.A.1.a | 1 | … können Kreis, Dreieck, Rechteck, Quadrat, Würfel und Kugel benennen | Projekt A: der Würfel |
+| MA.2.A.1.c | 1 | beschreiben Raumlagen mit den Begriffen zwischen, neben, auf, über, unter, innerhalb, ausserhalb, in der Mitte, vor, hinter, links, rechts | Zusammenbau: «Die Lasche kommt *hinter* die Fläche» |
+| MA.2.A.2.c | 1 | … können Rechteck, Quadrat, Dreieck, Kreis, Kugel und Würfel zerlegen und zusammensetzen (z.B. **falten, schneiden und aufkleben**; Tangramteile) … | Wörtliche Beschreibung des Papercraft-Prozesses |
+| MA.2.A.1.e | 2 | verstehen und verwenden die Begriffe Punkt, Ecke, Kante, Seitenfläche, Würfel, Quader | Fachsprache beim Entfalten in Blender (Edge, Face, Vertex) |
+| MA.2.A.1.f | 2 | erkennen und benennen geometrische Körper (Würfel, Quader, Kugel, Zylinder, Pyramide) und Figuren in der Umwelt und auf Bildern | LKW = Quader + Zylinder; Haus = Quader + Prisma |
+| MA.2.A.1.h | 2–3 | verstehen und verwenden die Begriffe Koordinaten, Ansicht, Seitenansicht, Aufsicht, Vorderansicht | Blender-Viewport: Front/Side/Top View |
+| MA.2.A.2.f | 2 | können reale Körper verschieben, kippen, drehen und erkennen entsprechende Abbildungen (z.B. einen Würfel zwei Mal kippen) | Mentale Rotation beim Zusammenbau |
 
 ### MA.2.B – Erforschen und Argumentieren
 
 | Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow |
 |---|---|---|---|
-| MA.2.B.1.e | 2 | erforschen Figuren und Körper und können Beziehungen formulieren (z.B. die Seitenflächen eines Quaders sind Rechtecke) | Entfaltetes Netz analysieren: Welche Flächen hat der Körper? |
-| MA.2.B.2.b | 2 | können **Würfel- und Quadernetze durch Falten überprüfen** | Kernkompetenz des Projekts: Netz falten und prüfen, ob es schliesst |
+| MA.2.B.1.d | 1–2 | erforschen Figuren und Körper und können Beziehungen formulieren (z.B. die Seitenflächen eines Quaders sind Rechtecke) | Entfaltetes Netz analysieren: Welche Flächen hat der Körper? |
+| MA.2.B.2.b | 2 | … können **Würfel- und Quadernetze durch Falten überprüfen** | Kernkompetenz des Projekts: Netz falten und prüfen, ob es schliesst |
 
 ### MA.2.C – Mathematisieren und Darstellen
 
 | Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow |
 |---|---|---|---|
-| MA.2.C.1.f | 2 | können die Aufsicht, Vorderansicht und Seitenansicht von Quadern und Würfelgebäuden skizzieren; können Würfelgebäude entsprechend der Aufsicht und Seitenansicht bauen und beschreiben | Blockbench-Modellierung aus Ansichten |
-| MA.2.C.1.i | 2 | können aus Quadraten und Rechtecken Würfel und Quader herstellen und umgekehrt **das Netz von Würfeln und Quadern durch Abwickeln zeichnen** | Exakt der Unfolding-Schritt – von Hand oder mit dem Paper Model Add-on |
-| MA.2.C.1.j | 2 | können zusammengesetzte Körper skizzieren und beschreiben (z.B. aus Schachteln, Rollen und Prismen) | Projekt B (LKW) als zusammengesetzter Körper |
-| MA.2.C.2.f | 2 | können nach bildlicher Anleitung falten (z.B. ein Schiff) | Bastelbogen mit Icon-Legende als bildliche Anleitung |
-| MA.2.C.2.j | 2 | können Faltungen, Skizzen und Zeichnungen nachvollziehen, beschreiben und überprüfen; können mit dem Computer Formen zeichnen, verändern und anordnen | Inkscape-Layout: Teile anordnen, Laschen ergänzen |
+| MA.2.C.1.e | 2 | können die Aufsicht, Vorderansicht und Seitenansicht von Quadern und Würfelgebäuden skizzieren; können Würfelgebäude entsprechend der Aufsicht und Seitenansicht bauen und beschreiben | Blockbench-Modellierung aus Ansichten |
+| MA.2.C.1.g | 2 | können aus Quadraten und Rechtecken Würfel und Quader herstellen und umgekehrt **das Netz von Würfeln und Quadern durch Abwickeln zeichnen** | Exakt der Unfolding-Schritt – von Hand oder mit dem Paper Model Add-on |
+| MA.2.C.1.h | 2–3 | können zusammengesetzte Körper skizzieren und beschreiben (z.B. aus Schachteln, Rollen und Prismen) | Projekt B (LKW) als zusammengesetzter Körper |
+| MA.2.C.2.d | 1–2 | können nach bildlicher Anleitung falten (z.B. ein Schiff) | Bastelbogen mit Icon-Legende als bildliche Anleitung |
+| MA.2.C.2.g | 2–3 | können Faltungen, Skizzen und Zeichnungen nachvollziehen, beschreiben und überprüfen; … können mit dem Computer Formen zeichnen, verändern und anordnen … | Inkscape-Layout: Teile anordnen, Laschen ergänzen |
 
 > **Besonderer Wert:** Der Lehrplan verlangt in Zyklus 2 explizit, Netze durch Abwickeln zu zeichnen und durch Falten zu überprüfen. Papercraft macht genau dieses Konzept physisch erlebbar – und der digitale Workflow zeigt, dass das «Abwickeln» ein algorithmischer Vorgang ist.
 
@@ -181,8 +183,8 @@ Kompetenz: «Die Schülerinnen und Schüler verstehen Aufbau und Funktionsweise 
 
 | Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow | Poster |
 |---|---|---|---|---|
-| MI.2.3.j | 2 | können lokale Geräte, lokales Netzwerk und das Internet als Speicherorte für private und öffentliche Daten unterscheiden | Lokale KI oder gehosteter Dienst: Bleibt das Eingabebild auf dem eigenen Rechner, oder geht es ins Internet? | Zyklus 2, Zeile l (Poster markiert Übergang zu Zyklus 3) |
-| MI.2.3.k | 2 | haben eine Vorstellung von den Leistungseinheiten informationsverarbeitender Systeme und können deren Relevanz für konkrete Anwendungen einschätzen (z.B. Speicherkapazität, Bildauflösung, Rechenkapazität, …) | Warum braucht TRELLIS.2 mehr Grafikspeicher als TripoSR? Warum genügt ein Eingabebild mit 512×512 px? Warum klappt lokale Generierung auf Schulgeräten meist nicht? | Zyklus 2, Zeile m (Poster markiert Übergang zu Zyklus 3) |
+| MI.2.3.j | 2–3 | können lokale Geräte, lokales Netzwerk und das Internet als Speicherorte für private und öffentliche Daten unterscheiden | Lokale KI oder gehosteter Dienst: Bleibt das Eingabebild auf dem eigenen Rechner, oder geht es ins Internet? | Zyklus 2, Zeile l |
+| MI.2.3.k | 2–3 | haben eine Vorstellung von den Leistungseinheiten informationsverarbeitender Systeme und können deren Relevanz für konkrete Anwendungen einschätzen (z.B. Speicherkapazität, Bildauflösung, Rechenkapazität, …) | Warum braucht TRELLIS.2 mehr Grafikspeicher als TripoSR? Warum genügt ein Eingabebild mit 512×512 px? Warum klappt lokale Generierung auf Schulgeräten meist nicht? | Zyklus 2, Zeile m |
 
 > **Hinweis zur Abgrenzung:** Das Prinzip Eingabe – Verarbeitung – Ausgabe ist erst in Zyklus 3 als Kompetenzstufe formuliert (MI.2.3.l online, Poster Zyklus 3 Zeile o). Wie ein KI-Modell aus einem Bild ein 3D-Modell macht, behandelt keine Kompetenzstufe in Zyklus 1 oder 2. Beides wird darum hier keinem Code zugeordnet.
 
@@ -225,14 +227,14 @@ Kompetenz: «Die Schülerinnen und Schüler verstehen Aufbau und Funktionsweise 
 ### Zyklus 1 (Kindergarten – 2. Klasse)
 
 - **Projekt:** A (Würfel), vorbereitet durch die Lehrperson in Blockbench
-- **Kernkompetenzen:** TTG.2.D.1.1a/2a/3a (schneiden, falten, kleben), TTG.2.E.1.2a (Schere feinmotorisch), MA.2.A.2.f (falten, schneiden, aufkleben), MI.2.2.a (formale Bastelanleitung befolgen)
+- **Kernkompetenzen:** TTG.2.D.1.1a/2a/3a (schneiden, falten, kleben), TTG.2.E.1.2a (Schere feinmotorisch), MA.2.A.2.c (falten, schneiden, aufkleben), MI.2.2.a (formale Bastelanleitung befolgen)
 - **KI-Anteil:** keiner im Unterricht; die Lehrperson bereitet die Bögen vor
 - **Sozialform:** geführte Aktivität, Halbklasse oder Eltern-Kind
 
 ### Zyklus 2 (3.–6. Klasse)
 
 - **Projekte:** B–D, zunehmend selbständige Nutzung der digitalen Werkzeuge
-- **Kernkompetenzen:** TTG.2.A.3.b (Schnittmuster als Planungsmittel), MA.2.B.2.b (Netze durch Falten überprüfen), MA.2.C.1.i (Netz durch Abwickeln zeichnen), MA.2.C.2.j (mit dem Computer Formen anordnen), MI.2.3.j (lokale KI oder Internet) und MI.2.3.k (Rechenleistung, Bildauflösung)
+- **Kernkompetenzen:** TTG.2.A.3.b (Schnittmuster als Planungsmittel), MA.2.B.2.b (Netze durch Falten überprüfen), MA.2.C.1.g (Netz durch Abwickeln zeichnen), MI.2.2.e (Computer führt vordefinierte Anweisungen aus); im Übergang zu Zyklus 3: MA.2.C.2.g (mit dem Computer Formen anordnen), MI.2.3.j (lokale KI oder Internet) und MI.2.3.k (Rechenleistung, Bildauflösung)
 - **KI-Anteil:** Schülerinnen und Schüler beobachten die Generierung und reflektieren das Ergebnis
 - **Sozialform:** Partnerarbeit, zunehmend eigenständig
 

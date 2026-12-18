@@ -115,7 +115,7 @@ Der Schwierigkeitsgrad muss die **«Zone der nächsten Entwicklung»** (Wygotski
 
 ## Bezug zum Lehrplan 21
 
-Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](https://v-fe.lehrplan.ch). Die Codes wurden gegen die offiziellen Kompetenz-Poster (TTG, MA und MI, Zyklus 1 und 2) abgeglichen; Wortlaut gekürzt. Die Stufenbuchstaben auf den Postern weichen teils von der Online-Fassung ab; Details im Verifizierungsstand von [docs/LEHRPLAN21.md](docs/LEHRPLAN21.md).
+Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](https://v-fe.lehrplan.ch). Der Wortlaut wurde gegen die offiziellen Kompetenz-Poster (TTG, MA und MI, Zyklus 1 und 2) geprüft und gekürzt. Codes und Zyklen folgen der Online-Fassung (Vorlage und Zürcher Fassung), weil die Poster die Stufen teils anders durchbuchstabieren; Details im Verifizierungsstand von [docs/LEHRPLAN21.md](docs/LEHRPLAN21.md).
 
 ### Textiles und Technisches Gestalten (TTG)
 
@@ -133,11 +133,11 @@ Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](
 
 | Kompetenzstufe | Wortlaut LP21 (gekürzt) | Bezug zum Workflow |
 |---|---|---|
-| **MA.2.A.2.f** (Z1) | Rechteck, Quadrat, Dreieck, Kreis, Kugel und Würfel zerlegen und zusammensetzen (z. B. **falten, schneiden und aufkleben**) | Wörtlich der Papercraft-Prozess |
-| **MA.2.A.1.g** (Z2) | Geometrische Körper erkennen und benennen (Würfel, Quader, Kugel, Zylinder, Pyramide) | LKW = Quader + Zylinder |
+| **MA.2.A.2.c** (Z1) | Rechteck, Quadrat, Dreieck, Kreis, Kugel und Würfel zerlegen und zusammensetzen (z. B. **falten, schneiden und aufkleben**) | Wörtlich der Papercraft-Prozess |
+| **MA.2.A.1.f** (Z2) | Geometrische Körper erkennen und benennen (Würfel, Quader, Kugel, Zylinder, Pyramide) | LKW = Quader + Zylinder |
 | **MA.2.B.2.b** (Z2) | **Würfel- und Quadernetze durch Falten überprüfen** | Netz falten und prüfen, ob es schliesst |
-| **MA.2.C.1.i** (Z2) | Aus Quadraten und Rechtecken Würfel und Quader herstellen und umgekehrt **das Netz durch Abwickeln zeichnen** | Exakt der Unfolding-Schritt |
-| **MA.2.C.2.f** (Z2) | Nach bildlicher Anleitung falten | Bastelbogen mit Icon-Legende |
+| **MA.2.C.1.g** (Z2) | Aus Quadraten und Rechtecken Würfel und Quader herstellen und umgekehrt **das Netz durch Abwickeln zeichnen** | Exakt der Unfolding-Schritt |
+| **MA.2.C.2.d** (Z1–2) | Nach bildlicher Anleitung falten | Bastelbogen mit Icon-Legende |
 
 ### Medien und Informatik (MI)
 
@@ -146,8 +146,8 @@ Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](
 | **MI.2.2.a** (Z1) | Formale Anleitungen erkennen und ihnen folgen (z. B. … Spiel- und **Bastelanleitungen** …) | Bastelbogen mit Icon-Legende |
 | **MI.1.3.c** (Z2) | Medien zum Erstellen und Präsentieren ihrer Arbeiten einsetzen | Bastelbogen gestalten, Prozess dokumentieren |
 | **MI.2.2.e** (Z2) | Verstehen, dass ein Computer nur vordefinierte Anweisungen ausführen kann … | Skript oder ComfyUI-Workflow als feste Abfolge von Schritten |
-| **MI.2.3.j** (Z2) | Lokale Geräte, lokales Netzwerk und das Internet als Speicherorte … unterscheiden | Lokale KI oder Online-Dienst: Wohin geht das Eingabebild? |
-| **MI.2.3.k** (Z2) | Relevanz von Leistungseinheiten für konkrete Anwendungen einschätzen (z. B. Speicherkapazität, Bildauflösung …) | Warum lokale KI eine starke Grafikkarte braucht |
+| **MI.2.3.j** (Z2–3) | Lokale Geräte, lokales Netzwerk und das Internet als Speicherorte … unterscheiden | Lokale KI oder Online-Dienst: Wohin geht das Eingabebild? |
+| **MI.2.3.k** (Z2–3) | Relevanz von Leistungseinheiten für konkrete Anwendungen einschätzen (z. B. Speicherkapazität, Bildauflösung …) | Warum lokale KI eine starke Grafikkarte braucht |
 
 ### Überfachliche Kompetenzen
 

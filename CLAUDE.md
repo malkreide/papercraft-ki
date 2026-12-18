@@ -18,7 +18,7 @@ Dieses Repo dokumentiert einen FOSS-Workflow für pädagogische Papercraft-Baste
 
 ## Qualitätsregeln für Inhalte
 
-- **Lehrplan 21:** Jeder Kompetenzcode wird gegen die offiziellen Kompetenz-Poster auf `v-ef.lehrplan.ch/container/STAMM_DE_Poster_*.pdf` geprüft, bevor er in `docs/LEHRPLAN21.md` landet. Wortlaut zitieren (gekürzt mit «…»), Stufenkennung mitführen (`TTG.2.D.1.2a`). Was nicht geprüft werden konnte, steht als solches im Verifizierungsblock am Dateianfang – nie stillschweigend aufnehmen.
+- **Lehrplan 21:** Jeder Kompetenzcode wird geprüft, bevor er in `docs/LEHRPLAN21.md` landet: der Wortlaut gegen die offiziellen Kompetenz-Poster auf `v-ef.lehrplan.ch/container/STAMM_DE_Poster_*.pdf`, Code und Zyklus gegen die Online-Fassung (`v-ef.lehrplan.ch/index.php?code=a|…`, für Zürich `zh.lehrplan.ch`). Die Poster buchstabieren die Stufen teils anders durch; massgebend ist der Online-Code. Wortlaut zitieren (gekürzt mit «…»), Stufenkennung mitführen (`TTG.2.D.1.2a`), Übergangsstufen als «1–2» bzw. «2–3». Was nicht geprüft werden konnte, steht als solches im Verifizierungsblock am Dateianfang – nie stillschweigend aufnehmen.
 - **KI-Modelle:** Angaben zu Modellen, VRAM und Lizenzen tragen ein Datum («Stand Oktober 2026»). Vor dem Ändern das jeweilige GitHub-Repository prüfen, nicht aus dem Gedächtnis schreiben.
 - **Zahlen:** Zeitangaben, Polygonzahlen, Laschengrössen, Altersgrenzen sind Heuristiken, bis sie durch einen realen Durchlauf belegt sind. Belegte Werte in `examples/*/README.md` dokumentieren und dann in die Hauptdokumentation übernehmen – nicht umgekehrt.
 - **Nichts versprechen, was nicht da ist:** Ordner und Dateien, die noch nicht existieren, werden als «(Roadmap)» gekennzeichnet. Keine toten Links.

@@ -11,15 +11,19 @@ die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 - Projekt A (Würfel): Durchlauf mit einem 5-jährigen Kind
 - Weitere Inkscape-Vorlagen (Legende Zyklus 2, Symbole) in `templates/inkscape/`
 - Beurteilungsraster für Lehrpersonen (Zyklus 1 und 2)
-- MA-Stufenbuchstaben in `docs/LEHRPLAN21.md` mit der Online-Fassung des Lehrplan 21 abgleichen (Poster und Online-Fassung vergeben teils andere Buchstaben)
 
 ### Changed
 - `docs/LEHRPLAN21.md`: MI-Kompetenzstufen gegen die Kompetenz-Poster Medien und Informatik (Zyklus 1 und 2) geprüft und auf Stufenebene zugeordnet: MI.1.3.b/c/d/e, MI.2.2.a/e, MI.2.3.j/k, je mit Wortlaut, Zyklus und Poster-Zeile; Titel nach Poster korrigiert («Algorithmen», «Informatiksysteme»)
 - `docs/LEHRPLAN21.md`: MI-Codes folgen der Online-Fassung (Vorlage und Zürcher Fassung identisch), weil das Poster zusätzliche, teils gleichlautende Zeilen führt und die Buchstaben dort verschoben sind; Abweichung im Verifizierungsstand dokumentiert
 - `docs/LEHRPLAN21.md`: Zuordnung «Eingabe → Verarbeitung → Ausgabe» bei MI.2.2 gestrichen (erst Zyklus 3, MI.2.3.l); Zuordnung «Funktionsweise des KI-Modells» bei MI.2.3 gestrichen (keine Stufe in Zyklus 1–2), ersetzt durch MI.2.3.j (Speicherorte lokal oder Internet) und MI.2.3.k (Leistungseinheiten); Fragen bleiben als Gesprächsanlass ohne Code
-- `docs/LEHRPLAN21.md`: Verifizierungsstand MA auf ⚠️, weil eine Stichprobe abweichende Stufenbuchstaben in der Online-Fassung zeigt (z. B. Poster MA.2.C.1.i = online MA.2.C.1.g); TTG-Stichprobe ohne Abweichung
+- `docs/LEHRPLAN21.md`, `README.md`: MA-Codes und -Zyklen auf die Online-Fassung umgestellt (vorher Poster-Buchstaben): MA.2.A.1.b → .a, MA.2.A.1.d → .c, MA.2.A.2.f → .c, MA.2.A.1.f → .e, MA.2.A.1.g → .f, MA.2.A.1.j → .h (Zyklus 2–3), MA.2.A.2.i → .f, MA.2.B.1.e → .d (1–2), MA.2.C.1.f → .e, MA.2.C.1.i → .g, MA.2.C.1.j → .h (2–3), MA.2.C.2.f → .d (1–2), MA.2.C.2.j → .g (2–3); MA.2.B.2.b unverändert. Achtung: MA.2.A.2.f bezeichnet jetzt «reale Körper verschieben, kippen, drehen» (vorher «zerlegen und zusammensetzen»). Ausgelassene Teilsätze einer Stufe mit «…» markiert
+- `docs/LEHRPLAN21.md`: Verifizierungsstand neu gegliedert (Wortlaut nach Poster, Codes und Zyklen nach Online-Fassung, Vorlage und Zürcher Fassung identisch); vollständiger TTG-Abgleich zeigt 4 abweichende Zeilen
+- `docs/LEHRPLAN21.md`: Vier TTG-Zeilen auf die Online-Fassung umgestellt: TTG.2.A.2.c → .b, TTG.2.B.1.2e → .2d (Zyklus 2–3), TTG.2.C.1.2c → .2b; TTG.2.B.1.1b von Zyklus 1 auf 1–2. Die übrigen 27 TTG-Zeilen stimmten bereits
 - `docs/LEHRPLAN21.md`: Zyklus 1 um MI.2.2.a (formale Bastelanleitung befolgen) ergänzt; Zyklus 2 nennt MI.2.3.j und MI.2.3.k statt MI.2.3
 - `README.md`, `README.en.md`, `docs/WORKFLOW.md`: MI-Angaben und Hinweis auf abweichende Stufenbuchstaben nachgeführt
+- `docs/LEHRPLAN21.md`, `README.md`: MI.2.3.j und MI.2.3.k korrigiert von Zyklus 2 auf 2–3 (online «Auftrag 3. Zyklus» mit Übergang aus Zyklus 2); in Zyklus 2 neu MI.2.2.e als Kernkompetenz, MI.2.3.j/k als Übergang zu Zyklus 3; «Lesehilfe Zyklus» ergänzt
+- `README.md`, `README.en.md`: Satz zum Prüfprinzip nachgeführt (Wortlaut nach Poster, Codes und Zyklen nach Online-Fassung)
+- `CLAUDE.md`: Prüfregel Lehrplan 21 präzisiert: Wortlaut gegen die Kompetenz-Poster, Code und Zyklus gegen die Online-Fassung (Vorlage, für Zürich zh.lehrplan.ch); Übergangsstufen als «1–2» bzw. «2–3»
 
 ## [0.2.0] - 2026-12-18
 
