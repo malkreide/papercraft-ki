@@ -99,7 +99,7 @@ In Schulen ist lokale KI-Generierung selten realistisch: Keine NVIDIA-GPUs, kein
 
 - **Zyklus 1:** Lehrperson bereitet Bastelbögen zu Hause oder im Makerspace vor (Blockbench → Blender → Inkscape).
 - **Zyklus 2:** Schülerinnen und Schüler modellieren selbst in Blockbench (läuft im Browser); Entfaltung und Layout übernimmt die Lehrperson oder erfolgt gemeinsam an einem Gerät.
-- **KI-Demonstration:** Die Lehrperson zeigt die Generierung einmal vor (vorbereitet oder über einen gehosteten Dienst) und nutzt sie als Gesprächsanlass für MI.2.3 – nicht als Arbeitsmittel für die Klasse.
+- **KI-Demonstration:** Die Lehrperson zeigt die Generierung einmal vor (vorbereitet oder über einen gehosteten Dienst) und nutzt sie als Gesprächsanlass – etwa dazu, ob das Eingabebild auf dem Rechner bleibt oder ins Internet geht (MI.2.3.j), und warum lokale KI viel Rechenleistung braucht (MI.2.3.k) –, nicht als Arbeitsmittel für die Klasse.
 
 ---
 
