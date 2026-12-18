@@ -8,6 +8,7 @@ die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 ## [Unreleased]
 
 ### Added
+- Foto des gebauten Würfels (Variante Würfelaugen) in `examples/01-wuerfel-einstieg/durchlauf-1-foto.jpg`, auf 1200 px verkleinert, ohne Metadaten
 - `examples/01-wuerfel-einstieg/`: Würfel-Bastelbogen für 5–6-Jährige (`wuerfel.obj`, `wuerfel-unfolded.svg`, `wuerfel-final.svg`, `wuerfel-final.pdf`, Vorschau-PNG), headless erzeugt, noch nicht gebaut
 - `scripts/unfold_obj.py`: OBJ headless mit Blender und Paper Model entfalten
 - `scripts/add_tabs.py`: Trapezlaschen (Standard 15 mm, 45°) und Linienkodierung nach README «Schritt 4», Ersatz für Tabgen mit Überlappungsprüfung
@@ -26,7 +27,7 @@ die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 - `docs/PAEDAGOGIK.md`: Linienstil der Faltlinien an README und WORKFLOW angeglichen (Bergfalte gestrichelt 5/3 statt Strich-Punkt, Talfalte gestrichelt 3/3)
 
 ### Geplant
-- Projekt A (Würfel): Foto in `examples/01-wuerfel-einstieg/README.md` nachtragen; Durchlauf mit einem 5-jährigen Kind
+- Projekt A (Würfel): Durchlauf mit einem 5-jährigen Kind
 - Weitere Inkscape-Vorlagen (Legende Zyklus 2, Symbole) in `templates/inkscape/`
 - Beurteilungsraster für Lehrpersonen (Zyklus 1 und 2)
 - MI-Kompetenzstufen gegen das offizielle Poster prüfen

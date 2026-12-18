@@ -1,6 +1,6 @@
 # Projekt A: «Der erste Würfel» (ab 5 Jahren)
 
-> **Stand 7. November 2026: digital erzeugt und einmal mit Kindern gebaut.** Die Dateien sind headless mit Blender, Paper Model und Inkscape entstanden. Beide Varianten wurden in [Durchlauf 1](#durchlauf-1) von Kindern (6 und 8 Jahre) gebaut, ca. 30 Min. auf 160 g/m², Laschen passten gut, wenig Hilfe nötig; das Foto fehlt noch (Roadmap).
+> **Stand 7. November 2026: digital erzeugt und einmal mit Kindern gebaut.** Die Dateien sind headless mit Blender, Paper Model und Inkscape entstanden. Beide Varianten wurden in [Durchlauf 1](#durchlauf-1) von Kindern (6 und 8 Jahre) gebaut, ca. 30 Min. auf 160 g/m², Laschen passten gut, wenig Hilfe nötig.
 
 <p align="center">
   <img src="wuerfel-final-preview.png" alt="Vorschau des Würfel-Bastelbogens: Kreuznetz mit sechs farbigen Flächen 1 bis 6, grauen Klebelaschen mit Tropfen und Legende unten rechts" width="380">
@@ -64,6 +64,10 @@ Zum Bearbeiten des SVG in Inkscape sollte die Schrift [Andika](https://software.
 
 Erster realer Bau, vor dem 7. November 2026, mit zwei Kindern (6 und 8 Jahre). Beide Varianten (Ziffern und Würfelaugen) wurden gebaut; beide Würfel liessen sich fertigstellen. Rückmeldung: «Hat super funktioniert.»
 
+<p align="center">
+  <img src="durchlauf-1-foto.jpg" alt="Gebauter Papierwürfel, Variante Würfelaugen, auf einem Holztisch: oben die Fünf, seitlich die Sechs und die Drei" width="380">
+</p>
+
 | Angabe | Wert |
 |---|---|
 | Varianten | Ziffern und Würfelaugen, je ein Würfel |
@@ -87,5 +91,4 @@ Was das für die Angaben im Haupt-README heisst:
 
 ## Offene Punkte
 
-- Foto nachtragen (ohne erkennbare Gesichter)
 - Durchlauf 2 mit einem 5-jährigen Kind: Laschen, Hilfe, Bastelzeit, Ziffern oder Würfelaugen
