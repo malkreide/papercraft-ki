@@ -1,6 +1,6 @@
 # Papercraft-KI: Educational Papercraft with Open-Source AI
 
-![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Version](https://img.shields.io/badge/version-0.2.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 > Generate, unfold and build your own 3D paper models – entirely with free software and locally running AI, designed for children aged 5–12 and mapped to the Swiss curriculum (Lehrplan 21).
@@ -47,7 +47,7 @@ The no-AI path (Blockbench → Blender → Inkscape) runs on any laptop and is t
 
 ## Status
 
-**v0.1 – documentation.** The workflow is described but not yet tested end to end. The first example, the [cube sheet](examples/01-wuerfel-einstieg/), has been built once with children aged 6 and 8 in both variants: about 30 minutes per cube on 160 g/m² paper, the 15 mm tabs worked well and little adult help was needed; not yet tried with 5-year-olds. The other examples and templates are placeholders. First-hand reports and example projects are welcome.
+**v0.2 – documentation, first example tested.** The workflow is described but not yet tested end to end. The first example, the [cube sheet](examples/01-wuerfel-einstieg/), has been built once with children aged 6 and 8 in both variants: about 30 minutes per cube on 160 g/m² paper, the 15 mm tabs worked well and little adult help was needed; not yet tried with 5-year-olds. The other examples and templates are placeholders. First-hand reports and example projects are welcome.
 
 ## Project structure
 

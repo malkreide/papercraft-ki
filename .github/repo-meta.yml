@@ -11,7 +11,7 @@ author_label: Autor
 github_user: malkreide
 default_branch: main
 language: markdown
-version: 0.1.0
+version: 0.2.0
 confirmed: true
 notes:
   - README.md ist bewusst die deutsche Hauptdatei (Zielgruppe Lehrplan 21, deutschsprachig);

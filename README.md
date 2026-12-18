@@ -2,7 +2,7 @@
 
 > **Eigene 3D-Papiermodelle generieren, entfalten und basteln – komplett mit freier Software und lokaler KI.**
 
-![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Version](https://img.shields.io/badge/version-0.2.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 [![FOSS](https://img.shields.io/badge/100%25-FOSS-brightgreen.svg)](#software-stack)
 [![Lehrplan 21](https://img.shields.io/badge/Lehrplan_21-Zyklus_1%E2%80%932-orange.svg)](docs/LEHRPLAN21.md)
@@ -10,7 +10,7 @@
 
 🇬🇧 [English summary](README.en.md)
 
-> **Status: v0.1 – Dokumentation.** Der Workflow ist beschrieben, aber noch nicht durchgehend getestet. Erstes Beispiel: der [Würfel-Bogen](examples/01-wuerfel-einstieg/) ist headless erzeugt (Blender → Paper Model → Skript → Inkscape) und in beiden Varianten einmal mit Kindern (6 und 8 Jahre) gebaut: ca. 30 Min. je Würfel auf 160 g/m², die 15-mm-Laschen passten gut, wenig Hilfe nötig; mit 5-Jährigen noch nicht erprobt; die übrigen Beispiele und Vorlagen sind Platzhalter. Erfahrungsberichte und erste Beispielprojekte sind willkommen – siehe [Mitmachen](#mitmachen).
+> **Status: v0.2 – Dokumentation, erstes Beispiel erprobt.** Der Workflow ist beschrieben, aber noch nicht durchgehend getestet. Erstes Beispiel: der [Würfel-Bogen](examples/01-wuerfel-einstieg/) ist headless erzeugt (Blender → Paper Model → Skript → Inkscape) und in beiden Varianten einmal mit Kindern (6 und 8 Jahre) gebaut: ca. 30 Min. je Würfel auf 160 g/m², die 15-mm-Laschen passten gut, wenig Hilfe nötig; mit 5-Jährigen noch nicht erprobt; die übrigen Beispiele und Vorlagen sind Platzhalter. Erfahrungsberichte und erste Beispielprojekte sind willkommen – siehe [Mitmachen](#mitmachen).
 
 ---
 
