@@ -6,11 +6,11 @@
 
 ## Verifizierungsstand
 
-Der Wortlaut der Kompetenzstufen stammt aus den offiziellen Kompetenz-Postern des Lehrplan 21 (TTG und Mathematik geprüft am 8. Oktober 2026, Medien und Informatik am 18. Dezember 2026, je Zyklus 1 und 2) und ist wo nötig gekürzt (gekennzeichnet mit «…»). Codes und Zyklen folgen der Online-Fassung (Ausnahme: vier TTG-Zeilen, siehe Tabelle): Am 18. Dezember 2026 wurde jede Tabellenzeile gegen die Vorlage ([v-ef.lehrplan.ch](https://v-ef.lehrplan.ch), Stand 29.2.2016) und die Zürcher Fassung ([zh.lehrplan.ch](https://zh.lehrplan.ch)) abgeglichen. Beide vergeben für alle hier verwendeten Stufen dieselben Codes und Zyklen.
+Der Wortlaut der Kompetenzstufen stammt aus den offiziellen Kompetenz-Postern des Lehrplan 21 (TTG und Mathematik geprüft am 8. Oktober 2026, Medien und Informatik am 18. Dezember 2026, je Zyklus 1 und 2) und ist wo nötig gekürzt (gekennzeichnet mit «…»). Codes und Zyklen folgen der Online-Fassung: Am 18. Dezember 2026 wurde jede Tabellenzeile gegen die Vorlage ([v-ef.lehrplan.ch](https://v-ef.lehrplan.ch), Stand 29.2.2016) und die Zürcher Fassung ([zh.lehrplan.ch](https://zh.lehrplan.ch)) abgeglichen. Beide vergeben für alle hier verwendeten Stufen dieselben Codes und Zyklen.
 
 | Fachbereich | Verifizierung |
 |---|---|
-| Textiles und Technisches Gestalten (TTG) | ⚠️ Wortlaut gegen Poster Zyklus 1/2 geprüft. Abgleich mit der Online-Fassung am 18.12.2026: 27 von 31 Zeilen stimmen; TTG.2.A.2.c (online TTG.2.A.2.b), TTG.2.B.1.1b (online Zyklus 1–2), TTG.2.B.1.2e (online TTG.2.B.1.2d, Zyklus 2–3) und TTG.2.C.1.2c (online TTG.2.C.1.2b) weichen ab, noch nicht umgestellt |
+| Textiles und Technisches Gestalten (TTG) | ✅ Wortlaut gegen Poster Zyklus 1/2 geprüft. Codes und Zyklen am 18.12.2026 gegen die Online-Fassung abgeglichen: 27 von 31 Zeilen stimmten, 4 umgestellt (TTG.2.A.2.c → .b, TTG.2.B.1.2e → .2d, TTG.2.C.1.2c → .2b; TTG.2.B.1.1b ist online eine Übergangsstufe 1–2) |
 | Mathematik (MA) | ✅ Wortlaut gegen Poster Zyklus 1/2 geprüft. Codes und Zyklen am 18.12.2026 gegen die Online-Fassung abgeglichen und umgestellt: 13 von 14 Codes trugen den abweichenden Poster-Buchstaben (z. B. «… das Netz von Würfeln und Quadern durch Abwickeln zeichnen»: Poster MA.2.C.1.i, online MA.2.C.1.g), 5 Stufen sind online Übergangsstufen (1–2 bzw. 2–3) |
 | Medien und Informatik (MI) | ✅ Wortlaut und Titel gegen Poster Zyklus 1/2 geprüft (18.12.2026). Codes und Zyklen nach der Online-Fassung, Poster-Zeile je Stufe angegeben (siehe unten) |
 
@@ -51,7 +51,7 @@ Innerhalb von TTG.2: **A** Gestaltungs- bzw. Designprozess · **B** Funktion und
 | TTG.2.A.1.a | 1 | können ihre Aufmerksamkeit auf ein Thema richten, Ideen sammeln und ordnen | Motivwahl: «Was möchtest du basteln?» Referenzbilder sammeln |
 | TTG.2.A.1.b | 2 | können eine Aufgabenstellung erfassen, Ideen und Informationen sammeln und nach eigenen oder vorgegebenen Kriterien ordnen | Prompt formulieren, Eingabebild auswählen, Schwierigkeitsgrad festlegen |
 | TTG.2.A.2.a | 1 | können bewusst einen Aspekt der Gestaltung in ihr Vorhaben integrieren (z.B. zu Funktion, Konstruktion, Gestaltungselemente, Verfahren, Material) | Entscheidung über Farbe, Grösse, Form des Modells |
-| TTG.2.A.2.c | 2 | können zu ausgewählten Aspekten Lösungen suchen und eigene Produktideen entwickeln … können Lösungen für eigene Produktideen aus Experimentierreihen ableiten | Varianten des KI-Modells vergleichen, Decimate-Parameter ausprobieren |
+| TTG.2.A.2.b | 2 | können zu ausgewählten Aspekten Lösungen suchen und eigene Produktideen entwickeln … können Lösungen für eigene Produktideen aus Experimentierreihen ableiten | Varianten des KI-Modells vergleichen, Decimate-Parameter ausprobieren |
 | TTG.2.A.3.a | 1 | können in einem Prozess angeleitete Schritte mit eigenen Ideen verbinden; können individuelle Produkte unter vorgegebenen Bedingungen und mit Unterstützung herstellen | Bastelbogen nach Anleitung bauen, eigene Farben/Motive einbringen |
 | TTG.2.A.3.b | 2 | können die formalen, funktionalen und konstruktiven Bedingungen der Aufgabenstellung berücksichtigen und für die Planung des Prozesses verwenden (z.B. Skizze, Plan, Arbeitsablauf, **Schnittmuster**, Modell); können das geplante Produkt mit punktueller Unterstützung herstellen | Der Bastelbogen *ist* das Schnittmuster; Reihenfolge der Teile planen |
 
@@ -59,9 +59,9 @@ Innerhalb von TTG.2: **A** Gestaltungs- bzw. Designprozess · **B** Funktion und
 
 | Code | Zyklus | Kompetenzstufe (Wortlaut LP21) | Bezug zum Workflow |
 |---|---|---|---|
-| TTG.2.B.1.1b | 1 | können für ihre eigenen Spielideen Objekte erfinden und herstellen (z.B. Geschicklichkeitsspiel, Windspiel, Spielplan) | Spielobjekte (Fahrzeuge, Figuren, Gebäude) aus Papier herstellen |
+| TTG.2.B.1.1b | 1–2 | … können für ihre eigenen Spielideen Objekte erfinden und herstellen (z.B. Geschicklichkeitsspiel, Windspiel, Spielplan) | Spielobjekte (Fahrzeuge, Figuren, Gebäude) aus Papier herstellen |
 | TTG.2.B.1.3a | 1 | können mit Materialien spielen und einfache Bauten konstruieren (z.B. Verpackungsmaterial, Steine, Dachlatten, Seile, Tücher) | Papiermodell als Konstruktion aus Flächen und Kanten |
-| TTG.2.B.1.2e | 2 | können den Schritt von zweidimensionalen Schnittmustern zu dreidimensionalen Kleidungsstücken oder Accessoires nachvollziehen und unter Anleitung ausführen | Direkte Analogie: 2D-Netz → 3D-Objekt (Transfer vom Textilen aufs Papier) |
+| TTG.2.B.1.2d | 2–3 | können den Schritt von zweidimensionalen Schnittmustern zu dreidimensionalen Kleidungsstücken oder Accessoires nachvollziehen und unter Anleitung ausführen | Direkte Analogie: 2D-Netz → 3D-Objekt (Transfer vom Textilen aufs Papier) |
 | TTG.2.B.1.3c | 2 | können Funktionen von stabilisierenden Elementen in Konstruktionen und Bauten erkennen und anwenden (z.B. Stütze, Verspannung, Verstrebung, Profil) | Klebelaschen und Kanten als stabilisierende Elemente; Papiergrammatur |
 
 ### TTG.2.C – Gestaltungselemente
@@ -70,7 +70,7 @@ Innerhalb von TTG.2: **A** Gestaltungs- bzw. Designprozess · **B** Funktion und
 |---|---|---|---|
 | TTG.2.C.1.2a | 1 | können Formen, Grössen, Ordnungen und Muster unterscheiden und erzählend beschreiben | Flächen des Modells benennen: Quadrat, Rechteck, Dreieck |
 | TTG.2.C.1.3a | 1 | können Farben unterscheiden und benennen und zu einfachen Aufträgen gezielt auswählen | Farbgebung des Modells in Blockbench oder Inkscape |
-| TTG.2.C.1.2c | 2 | können dreidimensionale Formen in ihren Produkten bewusst einsetzen (z.B. geometrische, organische, unregelmässige Formen) | Low-Poly-Vereinfachung: geometrische vs. organische Formen |
+| TTG.2.C.1.2b | 2 | … können dreidimensionale Formen in ihren Produkten bewusst einsetzen (z.B. geometrische, organische, unregelmässige Formen) | Low-Poly-Vereinfachung: geometrische vs. organische Formen |
 
 ### TTG.2.D – Verfahren
 
