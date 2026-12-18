@@ -115,7 +115,7 @@ Der Schwierigkeitsgrad muss die **«Zone der nächsten Entwicklung»** (Wygotski
 
 ## Bezug zum Lehrplan 21
 
-Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](https://v-fe.lehrplan.ch). Die Codes wurden gegen die offiziellen Kompetenz-Poster (TTG, MA und MI, Zyklus 1 und 2) abgeglichen; Wortlaut gekürzt. Die Stufenbuchstaben auf den Postern weichen teils von der Online-Fassung ab; Details im Verifizierungsstand von [docs/LEHRPLAN21.md](docs/LEHRPLAN21.md).
+Dieser Workflow adressiert Kompetenzen aus drei Fachbereichen des [Lehrplan 21](https://v-fe.lehrplan.ch). Der Wortlaut wurde gegen die offiziellen Kompetenz-Poster (TTG, MA und MI, Zyklus 1 und 2) geprüft und gekürzt. Codes und Zyklen folgen der Online-Fassung (Vorlage und Zürcher Fassung), weil die Poster die Stufen teils anders durchbuchstabieren; Details im Verifizierungsstand von [docs/LEHRPLAN21.md](docs/LEHRPLAN21.md).
 
 ### Textiles und Technisches Gestalten (TTG)
 

@@ -31,7 +31,7 @@ Idea ("a fire truck!")
 
 ## Curriculum mapping
 
-The project maps each step to competencies of the Swiss [Lehrplan 21](https://v-fe.lehrplan.ch) in three subject areas: Textiles and Technical Design (TTG), Mathematics (Form and Space) and Media and Informatics. Codes and wording were checked against the official competency posters for cycles 1 and 2. The stage letters on the posters partly differ from the online version of the curriculum; the verification note explains how this is handled. Details: [docs/LEHRPLAN21.md](docs/LEHRPLAN21.md) (German).
+The project maps each step to competencies of the Swiss [Lehrplan 21](https://v-fe.lehrplan.ch) in three subject areas: Textiles and Technical Design (TTG), Mathematics (Form and Space) and Media and Informatics. The wording was checked against the official competency posters for cycles 1 and 2. Codes and cycles follow the online version of the curriculum (template and Zurich version), because the posters partly letter the stages differently; the verification note explains the details. Details: [docs/LEHRPLAN21.md](docs/LEHRPLAN21.md) (German).
 
 ## Software stack
 
