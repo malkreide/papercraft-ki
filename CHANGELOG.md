@@ -7,9 +7,19 @@ die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Geplant
+- Projekt A (Würfel): Durchlauf mit einem 5-jährigen Kind
+- Weitere Inkscape-Vorlagen (Legende Zyklus 2, Symbole) in `templates/inkscape/`
+- Beurteilungsraster für Lehrpersonen (Zyklus 1 und 2)
+- MI-Kompetenzstufen gegen das offizielle Poster prüfen
+
+## [0.2.0] - 2026-12-18
+
+Erstes Beispielprojekt (Würfel) real durchlaufen und dokumentiert.
+
 ### Added
 - Foto des gebauten Würfels (Variante Würfelaugen) in `examples/01-wuerfel-einstieg/durchlauf-1-foto.jpg`, auf 1200 px verkleinert, ohne Metadaten
-- `examples/01-wuerfel-einstieg/`: Würfel-Bastelbogen für 5–6-Jährige (`wuerfel.obj`, `wuerfel-unfolded.svg`, `wuerfel-final.svg`, `wuerfel-final.pdf`, Vorschau-PNG), headless erzeugt, noch nicht gebaut
+- `examples/01-wuerfel-einstieg/`: Würfel-Bastelbogen für 5–6-Jährige (`wuerfel.obj`, `wuerfel-unfolded.svg`, `wuerfel-final.svg`, `wuerfel-final.pdf`, Vorschau-PNG), headless erzeugt
 - `scripts/unfold_obj.py`: OBJ headless mit Blender und Paper Model entfalten
 - `scripts/add_tabs.py`: Trapezlaschen (Standard 15 mm, 45°) und Linienkodierung nach README «Schritt 4», Ersatz für Tabgen mit Überlappungsprüfung
 - `scripts/make_wuerfel_final.py`: Zahlen 1–6 (Gegenseiten ergeben 7), Legende und A4-Layout für den Würfel
@@ -25,12 +35,6 @@ die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 - `scripts/README.md`: Windows-Pfade nachgetragen (Blender 5.2, Python 3.13.8); Inkscape auf dem Windows-Rechner noch nicht gefunden
 - Würfel-Beispiel auf 55 mm Kantenlänge vergrössert (vorher 50 mm); Mindestabstand Netz–Legende in `scripts/make_wuerfel_final.py` von 5 auf 4 mm, damit beides auf A4 passt
 - `docs/PAEDAGOGIK.md`: Linienstil der Faltlinien an README und WORKFLOW angeglichen (Bergfalte gestrichelt 5/3 statt Strich-Punkt, Talfalte gestrichelt 3/3)
-
-### Geplant
-- Projekt A (Würfel): Durchlauf mit einem 5-jährigen Kind
-- Weitere Inkscape-Vorlagen (Legende Zyklus 2, Symbole) in `templates/inkscape/`
-- Beurteilungsraster für Lehrpersonen (Zyklus 1 und 2)
-- MI-Kompetenzstufen gegen das offizielle Poster prüfen
 
 ## [0.1.0] - 2026-10-08
 
