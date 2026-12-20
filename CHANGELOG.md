@@ -12,6 +12,10 @@ die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 - Weitere Inkscape-Vorlagen (Legende Zyklus 2, Symbole) in `templates/inkscape/`
 - Beurteilungsraster für Lehrpersonen (Zyklus 1 und 2)
 
+### Added
+- Protokollbogen für Würfel-Durchläufe (`examples/01-wuerfel-einstieg/protokollbogen.svg`, `.pdf`; A4, eine Seite, ein Bogen pro Kind und Würfel): erfasst die in Durchlauf 1 fehlenden Angaben (Druckdatei und Skalierung, Kantenlänge, Klebstoff, Variante je Kind) sowie Hilfe je Arbeitsschritt, Verständnis der Legende und ob das Kind Ziffern schon lesen kann
+- `examples/01-wuerfel-einstieg/README.md`: Abschnitt «Durchlauf protokollieren»; Durchlauf 2 verweist auf den Protokollbogen
+
 ### Changed
 - `docs/LEHRPLAN21.md`: MI-Kompetenzstufen gegen die Kompetenz-Poster Medien und Informatik (Zyklus 1 und 2) geprüft und auf Stufenebene zugeordnet: MI.1.3.b/c/d/e, MI.2.2.a/e, MI.2.3.j/k, je mit Wortlaut, Zyklus und Poster-Zeile; Titel nach Poster korrigiert («Algorithmen», «Informatiksysteme»)
 - `docs/LEHRPLAN21.md`: MI-Codes folgen der Online-Fassung (Vorlage und Zürcher Fassung identisch), weil das Poster zusätzliche, teils gleichlautende Zeilen führt und die Buchstaben dort verschoben sind; Abweichung im Verifizierungsstand dokumentiert

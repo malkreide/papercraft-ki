@@ -22,6 +22,7 @@
 | `wuerfel-final.pdf` | Druckfertig, A4 hochkant, Text in Pfade umgewandelt | Inkscape 1.2.2 |
 | `wuerfel-final-preview.png` | Vorschau 150 dpi | Inkscape 1.2.2 |
 | `wuerfel-augen-final.svg`, `.pdf`, `-preview.png` | Variante mit Würfelaugen statt Ziffern | `scripts/make_wuerfel_final.py --motiv augen`, Inkscape 1.2.2 |
+| `protokollbogen.svg`, `.pdf` | [Protokollbogen](#durchlauf-protokollieren) für weitere Durchläufe, A4, eine Seite | SVG ist die Quelle (in Inkscape bearbeiten), PDF mit Inkscape 1.2.2 |
 
 ## Einstellungen
 
@@ -53,12 +54,29 @@ inkscape examples/01-wuerfel-einstieg/wuerfel-final.svg --export-type=png --expo
 
 Für die Augen-Variante dieselben zwei `inkscape`-Zeilen mit `wuerfel-augen-final` statt `wuerfel-final`.
 
+Den Protokollbogen nach einer Änderung am SVG neu als PDF ausgeben:
+
+```powershell
+inkscape examples/01-wuerfel-einstieg/protokollbogen.svg --export-type=pdf --export-text-to-path --export-filename=examples/01-wuerfel-einstieg/protokollbogen.pdf
+```
+
 Zum Bearbeiten des SVG in Inkscape sollte die Schrift [Andika](https://software.sil.org/andika/) (SIL, Open Font License) installiert sein; sonst fällt Inkscape auf eine Ersatzschrift zurück. Das PDF ist davon unabhängig.
 
 ## Drucken und Bauen
 
 - Papier 160–200 g/m² (160 g/m² in Durchlauf 1 erprobt), **in Originalgrösse (100 %)** drucken, nicht «an Seite anpassen»
 - Ablauf (Vorschlag; in Durchlauf 1 nicht Schritt für Schritt protokolliert): ausschneiden, Erwachsene helfen an den Laschenecken → alle roten Linien nach hinten falten → Laschen mit Klebestift einstreichen → zusammenkleben
+
+## Durchlauf protokollieren
+
+Für jeden weiteren Bau gibt es einen [Protokollbogen](protokollbogen.pdf) (A4, eine Seite), der während des Bastelns ausgefüllt wird: **ein Bogen pro Kind und Würfel**. Er fragt die Angaben ab, die in Durchlauf 1 «nicht erfasst» blieben (Druckdatei und Skalierung, nachgemessene Kantenlänge, Klebstoff, welches Kind welche Variante), dazu:
+
+- Hilfe je Arbeitsschritt (Kind allein, mit Hilfe, von Erwachsenen gemacht) und Bastelzeit mit Start, Ende und Pausen
+- ob die Symbole der Legende (Schneiden, Bergfalte, Kleben) ohne Erklärung verstanden wurden
+- ob das Kind die Ziffern 1–6 schon lesen kann – ohne diese Angabe lässt sich die Frage «Ziffern oder Würfelaugen» für Jüngere nicht beantworten
+- Laschen, Ergebnis und eine wörtliche Rückmeldung des Kindes
+
+Keine Namen eintragen; Fotos nur ohne erkennbare Gesichter. Danach die Werte als «Durchlauf N» in diese Datei übertragen, leere Felder als «nicht erfasst». Was sich bestätigt, wird anschliessend ins Haupt-README übernommen.
 
 ## Durchlauf 1
 
@@ -91,4 +109,4 @@ Was das für die Angaben im Haupt-README heisst:
 
 ## Offene Punkte
 
-- Durchlauf 2 mit einem 5-jährigen Kind: Laschen, Hilfe, Bastelzeit, Ziffern oder Würfelaugen
+- Durchlauf 2 mit einem 5-jährigen Kind, protokolliert mit dem [Protokollbogen](protokollbogen.pdf): Laschen, Hilfe, Bastelzeit, Ziffern oder Würfelaugen
