@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  Protokollbogen Würfel (Projekt A) – Papercraft-KI, MIT-Lizenz
+  Ein Bogen pro Kind und Würfel; Felder entsprechen der Tabelle «Durchlauf» in
+  examples/01-wuerfel-einstieg/README.md. Symbole wie templates/inkscape/legende-zyklus1.svg.
+  Schrift Andika (SIL OFL); das PDF enthält den Text als Pfade.
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+     width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>Protokollbogen Würfel – Durchlauf</title>
+  <sodipodi:namedview inkscape:document-units="mm"/>
+  <rect width="210" height="297" fill="#FFFFFF"/>
+  <g id="protokoll" inkscape:groupmode="layer" inkscape:label="Protokoll">
+    <text x="14.00" y="18.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:6.4px;fill:#1C2833;font-weight:bold">Protokollbogen Würfel – Durchlauf</text>
+    <path d="M 124.04,18.80 L 138.04,18.80" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="24.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#566573">Projekt A «Der erste Würfel» · ein Bogen pro Kind und Würfel</text>
+    <rect x="14.0" y="28.00" width="182.0" height="8.6" rx="1.5" fill="#F2F4F4"/>
+    <text x="17.00" y="31.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.0px;fill:#1C2833">Keine Namen eintragen. Fotos nur ohne erkennbare Gesichter.</text>
+    <text x="17.00" y="35.20" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.0px;fill:#1C2833">Was nicht beobachtet wurde, leer lassen: es wird als «nicht erfasst» übernommen.</text>
+    <circle cx="16.60" cy="41.95" r="2.6" fill="#1C2833"/>
+    <text x="16.60" y="43.25" text-anchor="middle" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.4px;fill:#FFFFFF;font-weight:bold">1</text>
+    <text x="21.20" y="43.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:4.2px;fill:#1C2833;font-weight:bold">Vorbereitung</text>
+    <path d="M 14.00,45.60 L 196.00,45.60" fill="none" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="14.00" y="51.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Datum</text>
+    <path d="M 25.83,52.40 L 51.83,52.40" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="58.83" y="51.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Alter des Kindes</text>
+    <path d="M 84.95,52.40 L 93.95,52.40" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="95.45" y="51.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Jahre</text>
+    <text x="110.70" y="51.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">weitere Kinder am Tisch:</text>
+    <rect x="150.38" y="48.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="154.78" y="51.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <rect x="165.08" y="48.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="169.48" y="51.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja, Anzahl</text>
+    <path d="M 185.75,52.40 L 196.00,52.40" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="58.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Variante:</text>
+    <rect x="30.87" y="55.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="35.27" y="58.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Ziffern (wuerfel-final.pdf)</text>
+    <rect x="79.21" y="55.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="83.61" y="58.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Würfelaugen (wuerfel-augen-final.pdf)</text>
+    <text x="14.00" y="65.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Druck:</text>
+    <rect x="26.70" y="62.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="31.09" y="65.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Originalgrösse (100 %)</text>
+    <rect x="68.69" y="62.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="73.09" y="65.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">an Seite anpassen</text>
+    <rect x="103.76" y="62.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="108.16" y="65.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">anders:</text>
+    <path d="M 120.77,66.40 L 138.77,66.40" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="145.77" y="65.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Papier</text>
+    <path d="M 157.25,66.40 L 169.25,66.40" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="170.75" y="65.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">g/m²</text>
+    <text x="14.00" y="72.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Kantenlänge am Ausdruck nachgemessen:</text>
+    <path d="M 77.89,73.40 L 89.89,73.40" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="91.39" y="72.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">mm (Soll: 55 mm)</text>
+    <text x="14.00" y="79.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Klebstoff:</text>
+    <rect x="31.11" y="76.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="35.51" y="79.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Klebestift</text>
+    <rect x="53.83" y="76.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="58.23" y="79.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Bastelleim</text>
+    <rect x="77.56" y="76.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="81.96" y="79.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">anderes:</text>
+    <path d="M 96.28,80.40 L 118.28,80.40" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="125.28" y="79.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Schere:</text>
+    <rect x="139.36" y="76.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="143.76" y="79.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Kinderschere</text>
+    <rect x="167.26" y="76.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="171.66" y="79.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">andere</text>
+    <circle cx="16.60" cy="87.75" r="2.6" fill="#1C2833"/>
+    <text x="16.60" y="89.05" text-anchor="middle" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.4px;fill:#FFFFFF;font-weight:bold">2</text>
+    <text x="21.20" y="89.20" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:4.2px;fill:#1C2833;font-weight:bold">Ablauf und Hilfe</text>
+    <path d="M 14.00,91.40 L 196.00,91.40" fill="none" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="92.00" y="97.40" text-anchor="middle" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.0px;fill:#1C2833;font-weight:bold">Kind allein</text>
+    <text x="115.00" y="97.40" text-anchor="middle" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.0px;fill:#1C2833;font-weight:bold">mit Hilfe</text>
+    <text x="138.00" y="97.40" text-anchor="middle" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.0px;fill:#1C2833;font-weight:bold">Erwachsene</text>
+    <text x="152.00" y="97.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.0px;fill:#1C2833;font-weight:bold">Bemerkung</text>
+    <path d="M 14.00,99.40 L 196.00,99.40" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="104.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Ausschneiden (gerade Linien)</text>
+    <rect x="90.50" y="101.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="113.50" y="101.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="136.50" y="101.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <path d="M 152.00,105.20 L 196.00,105.20" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="111.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Laschen ausschneiden (Schrägen)</text>
+    <rect x="90.50" y="108.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="113.50" y="108.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="136.50" y="108.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <path d="M 152.00,112.20 L 196.00,112.20" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="118.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Falten (rote Linien nach hinten)</text>
+    <rect x="90.50" y="115.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="113.50" y="115.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="136.50" y="115.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <path d="M 152.00,119.20 L 196.00,119.20" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="125.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Laschen mit Klebstoff einstreichen</text>
+    <rect x="90.50" y="122.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="113.50" y="122.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="136.50" y="122.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <path d="M 152.00,126.20 L 196.00,126.20" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="132.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Zusammenkleben</text>
+    <rect x="90.50" y="129.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="113.50" y="129.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="136.50" y="129.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <path d="M 152.00,133.20 L 196.00,133.20" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="140.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Bastelzeit: Start</text>
+    <path d="M 40.23,140.80 L 54.23,140.80" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="59.23" y="140.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Ende</text>
+    <path d="M 68.46,140.80 L 82.46,140.80" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="87.46" y="140.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Pausen</text>
+    <path d="M 100.05,140.80 L 109.05,140.80" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="110.55" y="140.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Min.</text>
+    <text x="122.09" y="140.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833;font-weight:bold">→ gesamt</text>
+    <path d="M 139.45,140.80 L 150.45,140.80" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="151.95" y="140.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Min.</text>
+    <text x="14.00" y="147.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Reihenfolge wie vorgeschlagen (schneiden → falten → einstreichen → kleben)?</text>
+    <rect x="133.41" y="144.25" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="137.81" y="147.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja</text>
+    <rect x="144.54" y="144.25" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="148.94" y="147.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <text x="18.00" y="153.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#566573">falls nein, wie:</text>
+    <path d="M 41.29,153.80 L 196.00,153.80" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <circle cx="16.60" cy="161.15" r="2.6" fill="#1C2833"/>
+    <text x="16.60" y="162.45" text-anchor="middle" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.4px;fill:#FFFFFF;font-weight:bold">3</text>
+    <text x="21.20" y="162.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:4.2px;fill:#1C2833;font-weight:bold">Bogen und Laschen</text>
+    <path d="M 14.00,164.80 L 101.00,164.80" fill="none" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="14.00" y="170.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Symbol ohne Erklärung verstanden?</text>
+    <g transform="translate(17.00,176.60) scale(0.8)" fill="none" stroke="#000000" stroke-linecap="round"><circle cx="-2.4" cy="-1.7" r="1.4" stroke-width="0.6"/><circle cx="-2.4" cy="1.7" r="1.4" stroke-width="0.6"/><path d="M -1.2,-0.9 L 4,1.3 M -1.2,0.9 L 4,-1.3" stroke-width="0.9"/></g>
+    <path d="M 22.00,176.60 L 32.00,176.60" fill="none" stroke="#000000" stroke-width="0.8"/>
+    <text x="35.00" y="177.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.0px;fill:#566573">Schneiden</text>
+    <rect x="53.00" y="175.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="57.40" y="177.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja</text>
+    <rect x="63.13" y="175.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="67.53" y="177.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nach Erklärung</text>
+    <rect x="92.82" y="175.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="97.22" y="177.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <path d="M 14.40,185.70 L 17.00,181.50 L 19.60,185.70 Z" fill="#E74C3C"/>
+    <path d="M 22.00,183.60 L 32.00,183.60" fill="none" stroke="#E74C3C" stroke-width="0.5" stroke-dasharray="4.375,1.25"/>
+    <text x="35.00" y="184.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.0px;fill:#566573">Bergfalte</text>
+    <rect x="53.00" y="182.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="57.40" y="184.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja</text>
+    <rect x="63.13" y="182.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="67.53" y="184.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nach Erklärung</text>
+    <rect x="92.82" y="182.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="97.22" y="184.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <path d="M 0,-0.5 C 0.17,-0.25 0.32,-0.07 0.32,0.13 A 0.32,0.32 0 0 1 -0.32,0.13 C -0.32,-0.07 -0.17,-0.25 0,-0.5 Z" transform="translate(17.00,190.60) scale(5.6)" fill="#FFFFFF" stroke="#566573" stroke-width="0.07" stroke-linejoin="round"/>
+    <path d="M 22.00,193.20 L 24.80,188.40 L 29.20,188.40 L 32.00,193.20 Z" fill="#D5D8DC" stroke="#BDC3C7" stroke-width="0.2"/>
+    <path d="M 0,-0.5 C 0.17,-0.25 0.32,-0.07 0.32,0.13 A 0.32,0.32 0 0 1 -0.32,0.13 C -0.32,-0.07 -0.17,-0.25 0,-0.5 Z" transform="translate(27.00,190.90) scale(3.6)" fill="#FFFFFF" stroke="#566573" stroke-width="0.11" stroke-linejoin="round"/>
+    <text x="35.00" y="191.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.0px;fill:#566573">Kleben</text>
+    <rect x="53.00" y="189.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="57.40" y="191.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja</text>
+    <rect x="63.13" y="189.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="67.53" y="191.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nach Erklärung</text>
+    <rect x="92.82" y="189.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="97.22" y="191.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <text x="14.00" y="198.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Laschen (15 mm):</text>
+    <rect x="18.00" y="201.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="22.40" y="204.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">passend</text>
+    <rect x="38.46" y="201.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="42.86" y="204.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">zu klein</text>
+    <rect x="58.14" y="201.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="62.54" y="204.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">zu gross</text>
+    <text x="14.00" y="211.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Probleme im Würfelinneren (stossen an, lösen sich):</text>
+    <rect x="18.00" y="214.25" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="22.40" y="217.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <rect x="32.70" y="214.25" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="37.10" y="217.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja:</text>
+    <path d="M 42.32,217.80 L 101.00,217.80" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <circle cx="109.60" cy="161.15" r="2.6" fill="#1C2833"/>
+    <text x="109.60" y="162.45" text-anchor="middle" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.4px;fill:#FFFFFF;font-weight:bold">4</text>
+    <text x="114.20" y="162.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:4.2px;fill:#1C2833;font-weight:bold">Ziffern oder Würfelaugen</text>
+    <path d="M 107.00,164.80 L 196.00,164.80" fill="none" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="107.00" y="170.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Kann das Kind die Ziffern 1–6 schon lesen?</text>
+    <rect x="111.00" y="173.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="115.40" y="176.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja</text>
+    <rect x="121.13" y="173.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="125.53" y="176.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">teilweise</text>
+    <rect x="141.54" y="173.65" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="145.94" y="176.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <text x="107.00" y="183.40" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Ziffern gelesen bzw. Augen erkannt:</text>
+    <rect x="111.00" y="186.25" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="115.40" y="189.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">alle</text>
+    <rect x="123.67" y="186.25" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="128.07" y="189.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">teilweise</text>
+    <rect x="144.09" y="186.25" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="148.49" y="189.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">keine</text>
+    <rect x="159.26" y="186.25" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="163.66" y="189.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nicht geprüft</text>
+    <text x="107.00" y="196.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">6 und 9 verwechselt:</text>
+    <rect x="111.00" y="198.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="115.40" y="201.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <rect x="124.70" y="198.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="129.10" y="201.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja</text>
+    <rect x="134.82" y="198.85" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="139.22" y="201.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">trifft nicht zu (Augen)</text>
+    <text x="107.00" y="208.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Beide Varianten gezeigt?</text>
+    <rect x="111.00" y="211.45" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="115.40" y="214.20" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <rect x="124.70" y="211.45" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="129.10" y="214.20" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja, bevorzugt:</text>
+    <rect x="151.60" y="211.45" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="156.00" y="214.20" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Ziffern</text>
+    <rect x="167.82" y="211.45" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="172.22" y="214.20" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Augen</text>
+    <rect x="183.57" y="211.45" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="187.97" y="214.20" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">egal</text>
+    <circle cx="16.60" cy="225.15" r="2.6" fill="#1C2833"/>
+    <text x="16.60" y="226.45" text-anchor="middle" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.4px;fill:#FFFFFF;font-weight:bold">5</text>
+    <text x="21.20" y="226.60" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:4.2px;fill:#1C2833;font-weight:bold">Ergebnis</text>
+    <path d="M 14.00,228.80 L 196.00,228.80" fill="none" stroke="#1C2833" stroke-width="0.3"/>
+    <rect x="14.00" y="232.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="18.40" y="234.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">fertig gebaut</text>
+    <rect x="41.70" y="232.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="46.10" y="234.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">fertig, Erwachsene haben übernommen</text>
+    <rect x="107.77" y="232.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="112.17" y="234.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">abgebrochen, weil:</text>
+    <path d="M 141.48,235.60 L 196.00,235.60" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="241.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Würfel danach:</text>
+    <rect x="39.85" y="239.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="44.25" y="241.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">hält</text>
+    <rect x="54.07" y="239.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="58.47" y="241.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Kanten klaffen</text>
+    <rect x="83.82" y="239.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="88.22" y="241.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">geht wieder auf</text>
+    <text x="121.35" y="241.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Foto:</text>
+    <rect x="132.01" y="239.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="136.41" y="241.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">ja, ohne Gesichter</text>
+    <rect x="167.21" y="239.05" width="3.0" height="3.0" rx="0.3" fill="#FFFFFF" stroke="#1C2833" stroke-width="0.3"/>
+    <text x="171.61" y="241.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">nein</text>
+    <text x="14.00" y="248.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Was hat gehakt?</text>
+    <path d="M 40.88,249.60 L 196.00,249.60" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <path d="M 14.00,256.60 L 196.00,256.60" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <path d="M 14.00,263.60 L 196.00,263.60" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="269.80" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:3.2px;fill:#1C2833">Was hat das Kind gesagt (wörtlich, ohne Namen)?</text>
+    <path d="M 89.90,270.60 L 196.00,270.60" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <path d="M 14.00,277.60 L 196.00,277.60" fill="none" stroke="#95A5A6" stroke-width="0.25"/>
+    <text x="14.00" y="288.00" style="font-family:Andika,'DejaVu Sans',sans-serif;font-size:2.5px;fill:#566573">Danach als «Durchlauf N» in examples/01-wuerfel-einstieg/README.md übertragen. papercraft-ki · MIT-Lizenz · Stand Dezember 2026</text>
+  </g>
+</svg>
