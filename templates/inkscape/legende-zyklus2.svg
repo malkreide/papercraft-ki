@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  Legende Zyklus 2 (8–12 Jahre) – Papercraft-KI, MIT-Lizenz
+  Für Kinder, die lesen: Fachbegriff (class «begriff») und kurze Anweisung (class
+  «erklaerung») neben dem gleichen Symbol wie in legende-zyklus1.svg.
+
+  Linienkodierung wie README «Schritt 4» / docs/WORKFLOW.md:
+    Schnittlinie  #000000 durchgezogen 0,8 mm
+    Bergfalte     #E74C3C gestrichelt 5,3
+    Talfalte      #2E86C1 gestrichelt 3,3
+    Klebelasche   #D5D8DC Fläche, Klebetropfen
+  Die Musterlinien sind 21 mm lang: 5,3 und 3,3 gehen darin ohne Streckung auf und enden
+  mit einem Strich.
+
+  Nutzung in Inkscape: Gruppe «legende-zyklus2» kopieren und auf dem Bogen einfügen, nicht
+  skalieren (sonst stimmen die Strichmasse nicht mehr). Zeilen, die auf dem Bogen nicht
+  vorkommen (z. B. Nummern bei Farbsymbolen), löschen, die Zeilen darunter um 10 mm nach
+  oben schieben und den Rahmen je Zeile um 10 mm kürzen.
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+     width="80mm" height="57mm" viewBox="0 0 80 57">
+  <sodipodi:namedview inkscape:document-units="mm"/>
+  <g id="legende-zyklus2" inkscape:label="Legende Zyklus 2"
+     data-width="80" data-row-height="10" data-padding-top="4" data-padding-bottom="3">
+    <rect id="legende-rahmen" x="0.15" y="0.15" width="79.7" height="56.7" rx="3" ry="3"
+          fill="#FFFFFF" stroke="#BDC3C7" stroke-width="0.3"/>
+
+    <g id="legende-schneiden" inkscape:label="Schneiden" transform="translate(0,4)">
+      <g transform="translate(8,5)" fill="none" stroke="#000000" stroke-linecap="round">
+        <circle cx="-2.4" cy="-1.7" r="1.4" stroke-width="0.6"/>
+        <circle cx="-2.4" cy="1.7" r="1.4" stroke-width="0.6"/>
+        <path d="M -1.2,-0.9 L 4,1.3 M -1.2,0.9 L 4,-1.3" stroke-width="0.9"/>
+      </g>
+      <path d="M 15,5 L 36,5" fill="none" stroke="#000000" stroke-width="0.8"/>
+      <text class="begriff" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.6px;font-weight:bold;fill:#000000" x="40" y="4.4">Schnittlinie</text>
+      <text class="erklaerung" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.2px;fill:#2C3E50" x="40" y="8.4">schneiden</text>
+    </g>
+
+    <g id="legende-bergfalte" inkscape:label="Bergfalte" transform="translate(0,14)">
+      <path d="M 4.8,7.6 L 8,2.4 L 11.2,7.6 Z" fill="#E74C3C"/>
+      <path d="M 15,5 L 36,5" fill="none" stroke="#E74C3C" stroke-width="0.5"
+            stroke-dasharray="5,3"/>
+      <text class="begriff" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.6px;font-weight:bold;fill:#000000" x="40" y="4.4">Bergfalte</text>
+      <text class="erklaerung" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.2px;fill:#2C3E50" x="40" y="8.4">nach hinten falten</text>
+    </g>
+
+    <g id="legende-talfalte" inkscape:label="Talfalte" transform="translate(0,24)">
+      <path d="M 4.8,2.4 L 11.2,2.4 L 8,7.6 Z" fill="#2E86C1"/>
+      <path d="M 15,5 L 36,5" fill="none" stroke="#2E86C1" stroke-width="0.5"
+            stroke-dasharray="3,3"/>
+      <text class="begriff" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.6px;font-weight:bold;fill:#000000" x="40" y="4.4">Talfalte</text>
+      <text class="erklaerung" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.2px;fill:#2C3E50" x="40" y="8.4">nach vorne falten</text>
+    </g>
+
+    <g id="legende-kleben" inkscape:label="Kleben" transform="translate(0,34)">
+      <path d="M 0,-0.5 C 0.17,-0.25 0.32,-0.07 0.32,0.13 A 0.32,0.32 0 0 1 -0.32,0.13 C -0.32,-0.07 -0.17,-0.25 0,-0.5 Z"
+            transform="translate(8,5) scale(7)" fill="#FFFFFF" stroke="#566573"
+            stroke-width="0.057" stroke-linejoin="round"/>
+      <path d="M 16.5,8.5 L 21,1.5 L 30,1.5 L 34.5,8.5 Z" fill="#D5D8DC" stroke="#BDC3C7"
+            stroke-width="0.2"/>
+      <path d="M 0,-0.5 C 0.17,-0.25 0.32,-0.07 0.32,0.13 A 0.32,0.32 0 0 1 -0.32,0.13 C -0.32,-0.07 -0.17,-0.25 0,-0.5 Z"
+            transform="translate(25.5,5) scale(4.6)" fill="#FFFFFF" stroke="#566573"
+            stroke-width="0.087" stroke-linejoin="round"/>
+      <text class="begriff" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.6px;font-weight:bold;fill:#000000" x="40" y="4.4">Klebelasche</text>
+      <text class="erklaerung" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.2px;fill:#2C3E50" x="40" y="8.4">Leim auftragen</text>
+    </g>
+
+    <g id="legende-nummern" inkscape:label="Nummern" transform="translate(0,44)">
+      <circle cx="8" cy="5" r="3" fill="#FFFFFF" stroke="#000000" stroke-width="0.4"/>
+      <text style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.6px;font-weight:bold;fill:#000000;text-anchor:middle" x="8" y="6.3">5</text>
+      <path d="M 15,8 L 17.5,2 L 22.5,2 L 25,8 Z" fill="#D5D8DC" stroke="#BDC3C7" stroke-width="0.2"/>
+      <text style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.6px;font-weight:bold;fill:#000000;text-anchor:middle" x="20" y="6.3">5</text>
+      <path d="M 25.4,5 L 28.6,5 M 27.4,3.8 L 28.6,5 L 27.4,6.2" fill="none" stroke="#000000"
+            stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="29.5" y="2" width="6" height="6" fill="#FFFFFF" stroke="#000000" stroke-width="0.4"/>
+      <text style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.6px;font-weight:bold;fill:#000000;text-anchor:middle" x="32.5" y="6.3">5</text>
+      <text class="begriff" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.6px;font-weight:bold;fill:#000000" x="40" y="4.4">Nummern</text>
+      <text class="erklaerung" style="font-family:Andika,'Comic Neue','DejaVu Sans',sans-serif;font-size:3.2px;fill:#2C3E50" x="40" y="8.4">5 klebt auf 5</text>
+    </g>
+  </g>
+</svg>
