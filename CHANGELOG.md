@@ -9,11 +9,12 @@ die Versionierung [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Geplant
 - Projekt A (Würfel): Durchlauf mit einem 5-jährigen Kind
-- Weitere Inkscape-Vorlagen (Legende Zyklus 2, Symbole) in `templates/inkscape/`
+- Weitere Inkscape-Vorlagen (Farbschema, Symbole) in `templates/inkscape/`
 - Beurteilungsraster (`docs/BEURTEILUNGSRASTER.md`) im Unterricht erproben und Stufenbeschreibungen nachführen
 
 ### Added
 - `docs/BEURTEILUNGSRASTER.md`: Beurteilungsraster für Lehrpersonen, Zyklus 1 (9 Kriterien, ausgelegt auf den Würfel) und Zyklus 2 (8 Grundkriterien, 4 Zusatzkriterien mit digitalem Anteil), je mit drei Stufen, dazu Kopiervorlage pro Kind; nur Codes aus der geprüften Matrix in `docs/LEHRPLAN21.md`; Entwurf, noch nicht im Unterricht erprobt. Verlinkt in `README.md`, `README.en.md`, `docs/LEHRPLAN21.md` und `docs/PAEDAGOGIK.md`
+- `templates/inkscape/legende-zyklus2.svg`: Legende mit Fachbegriffen und kurzen Anweisungen für Zyklus 2 (Schnittlinie, Bergfalte 5/3 mm, Talfalte 3/3 mm, Klebelasche, Nummern); noch nicht mit Kindern erprobt
 - Protokollbogen für Würfel-Durchläufe (`examples/01-wuerfel-einstieg/protokollbogen.svg`, `.pdf`; A4, eine Seite, ein Bogen pro Kind und Würfel): erfasst die in Durchlauf 1 fehlenden Angaben (Druckdatei und Skalierung, Kantenlänge, Klebstoff, Variante je Kind) sowie Hilfe je Arbeitsschritt, Verständnis der Legende und ob das Kind Ziffern schon lesen kann
 - `examples/01-wuerfel-einstieg/README.md`: Abschnitt «Durchlauf protokollieren»; Durchlauf 2 verweist auf den Protokollbogen
 
