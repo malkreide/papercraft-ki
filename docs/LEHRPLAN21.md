@@ -224,6 +224,8 @@ Kompetenz: «Die Schülerinnen und Schüler verstehen Aufbau und Funktionsweise 
 
 ## 5. Einsatzempfehlungen nach Zyklus
 
+Beobachtbare Kriterien zu diesen Kompetenzen: [Beurteilungsraster für Lehrpersonen](BEURTEILUNGSRASTER.md) (Entwurf).
+
 ### Zyklus 1 (Kindergarten – 2. Klasse)
 
 - **Projekt:** A (Würfel), vorbereitet durch die Lehrperson in Blockbench

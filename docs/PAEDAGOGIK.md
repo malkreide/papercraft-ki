@@ -170,6 +170,8 @@ Ein entscheidender Vorteil des KI-Workflows: Das Kind ist **nicht auf vorgeferti
 | **Konzentrationsschwierigkeiten** | Modelle in wenige, grosse Teile aufteilen; kurze Arbeitssequenzen |
 | **Hochbegabung** | Höhere Polygon-Anzahl, eigene 3D-Modelle in Blockbench erstellen |
 
+Wie sich diese Anpassungen auf die Beurteilung auswirken, steht im [Beurteilungsraster](BEURTEILUNGSRASTER.md#fair-beurteilen).
+
 ---
 
 ## Quellen

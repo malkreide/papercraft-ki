@@ -418,6 +418,10 @@ Der Workflow ermöglicht einfache **Differenzierung** über drei Stellschrauben:
 2. **Laschengrösse** (Inkscape Tabgen): Grössere Laschen = einfacher
 3. **Vorperforierung** (Schneideplotter): Eliminiert den Schneideschritt
 
+### Beurteilung
+
+Das [Beurteilungsraster](docs/BEURTEILUNGSRASTER.md) enthält Kriterien mit je drei Stufen für Zyklus 1 und Zyklus 2 sowie eine Kopiervorlage pro Kind. Es ist ein Entwurf und noch nicht im Unterricht erprobt.
+
 ### Workshop-Format (90 Min.)
 
 ```
@@ -441,6 +445,7 @@ Der Workflow ermöglicht einfache **Differenzierung** über drei Stellschrauben:
 | [docs/WORKFLOW.md](docs/WORKFLOW.md) | Technischer Deep-Dive in jeden Pipeline-Schritt |
 | [docs/PAEDAGOGIK.md](docs/PAEDAGOGIK.md) | Entwicklungspsychologische Grundlagen |
 | [docs/LEHRPLAN21.md](docs/LEHRPLAN21.md) | Vollständige Kompetenzmatrix mit Aufgabenbeispielen |
+| [docs/BEURTEILUNGSRASTER.md](docs/BEURTEILUNGSRASTER.md) | Beurteilungsraster für Lehrpersonen, Zyklus 1 und 2 (Entwurf) |
 | [templates/](templates/) | ComfyUI-Workflows, Inkscape-Vorlagen, Legenden (Roadmap) |
 | [examples/](examples/) | Beispielprojekte nach Schwierigkeitsgrad (Roadmap) |
 
